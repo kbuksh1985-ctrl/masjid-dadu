@@ -2,7 +2,7 @@
   "_readme": "Items people can sponsor. requiredQty and unitCostPKR stay null until confirmed (a real quotation). log records what physically happened: type purchased | delivered, with qty, date and a ref. In-kind gifts (someone gives bags, not money) go in donations.json with type 'in_kind', item and qty, never here.",
   "items": [
     {
-      "id": "cement", "phase": "P1", "icon": "bag", "img": "gali", "requiredQty": 20, "unitCostPKR": null,
+      "id": "cement", "phase": "P1", "icon": "bag", "img": "gali", "requiredQty": 20, "unitCostPKR": 1580,
       "title": { "rur": "Cement ki bori", "en": "Bag of cement", "ur": "سیمنٹ کی بوری", "ar": "كيس إسمنت" },
       "unit": { "rur": "bori", "en": "bags", "ur": "بوریاں", "ar": "أكياس" },
       "desc": { "rur": "Andar aane wali gali ke farsh ke liye.", "en": "For the entrance corridor floor.", "ur": "اندر آنے والی گلی کے فرش کے لیے۔", "ar": "لأرضية الممر المؤدي إلى المسجد." },

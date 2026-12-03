@@ -2,7 +2,7 @@
   "_readme": "Construction phases. status: upcoming | fundraising | funded | purchased | in_progress | completed. targetPKR, completionPct and completedOn stay null until confirmed. Only one phase should be 'fundraising' at a time; set campaign.json currentPhase to it.",
   "phases": [
     {
-      "id": "P1", "order": 1, "status": "fundraising", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "id": "P1", "order": 1, "status": "fundraising", "targetPKR": 31600, "completionPct": null, "completedOn": null,
       "img": "gali", "photos": ["gali"], "quotations": [], "receipts": [],
       "title": { "rur": "Andar aane wali gali ka farsh", "en": "Entrance corridor floor", "ur": "اندر آنے والی گلی کا فرش", "ar": "أرضية الممر المؤدي إلى المسجد" },
       "desc": {
