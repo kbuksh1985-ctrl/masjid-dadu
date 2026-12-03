@@ -8,7 +8,7 @@
   var DOC_RE = /^receipts\/[\w.\-]+\.(jpe?g|png|webp|pdf)$/i;
   var ICONS = { bag: 'i-bag', tiles: 'i-tiles', ceiling: 'i-ceiling', paint: 'i-paint', fan: 'i-fan', window: 'i-window', tap: 'i-tap', speaker: 'i-speaker' };
   var SITE = 'https://kbuksh1985-ctrl.github.io/masjid-dadu/';
-  var WA = '923153429198';
+  var WA = '923213458570';
 
   var lang = pickLang(), data = null, R = null;
   var state = { amount: null, purpose: 'general', donShown: PAGE };
