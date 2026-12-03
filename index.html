@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masjid Tameer – Dadu</title>
+<meta name="description" content="1 saal se Allah ka ghar mukammal hone ka muntazir hai. Dadu, Sindh ki ek masjid ki tameer mein hissa dalen. Sadqa-e-jariya.">
+<meta property="og:title" content="1 saal se Allah ka ghar mukammal hone ka muntazir hai">
+<meta property="og:description" content="Dadu, Sindh ki masjid: kya ho chuka, kya baqi hai, aur aap kaise hissa daal sakte hain.">
+<meta property="og:image" content="https://kbuksh1985-ctrl.github.io/masjid-dadu/img/exterior.jpg">
+<meta property="og:url" content="https://kbuksh1985-ctrl.github.io/masjid-dadu/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b5d3b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0b5d3b; --green-2:#0f7a4d; --green-soft:#e6f2ea;
+    --gold:#c9a227; --gold-soft:#fbf3dc;
+    --amber:#d97a00; --amber-soft:#fdf0dc;
+    --ink:#1d2a24; --muted:#5d6b64; --line:#e3e0d6;
+    --bg:#faf7f0; --card:#ffffff;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;padding-bottom:88px}
+  img,video{max-width:100%;display:block}
+  a{color:var(--green-2)}
+  .wrap{max-width:1040px;margin:0 auto;padding-inline:18px}
+  .en{color:var(--muted);font-size:.9rem;font-style:italic}
+  h2{font-size:1.6rem;line-height:1.25;margin:0 0 6px;color:var(--green)}
+  section{padding-block:44px}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+
+  /* hero */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;
+        background:#0b3a27 url(img/exterior.jpg) center 30%/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,30,20,.25) 0%,rgba(6,30,20,.55) 45%,rgba(6,30,20,.92) 100%)}
+  .hero .wrap{position:relative;padding-block:40px 48px;width:100%}
+  .place{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+         padding:6px 12px;border-radius:999px;font-size:.85rem;margin-bottom:16px}
+  .banner{background:var(--green-2);border:3px solid rgba(255,255,255,.9);border-radius:14px;padding:14px 18px;max-width:640px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .banner h1{margin:0;font-size:clamp(1.5rem,5.4vw,2.4rem);line-height:1.2;font-weight:700}
+  .banner h1 span{color:#ffe066;display:block}
+  .hero p.lead{max-width:600px;margin:16px 0 22px;font-size:1.05rem;opacity:.95}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600}
+  .btn-gold{background:var(--gold);color:#1b1404}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-green{background:var(--green-2);color:#fff}
+
+  /* hadith */
+  .hadith{background:var(--green);color:#fff;text-align:center}
+  .hadith .ar{font-family:Amiri,serif;font-size:min(2.3rem,6vw);line-height:1.9;direction:rtl;unicode-bidi:isolate;
+              display:block;width:fit-content;max-width:100%;margin:0 auto 10px;text-align:center;white-space:nowrap}
+  .hadith p{margin:6px auto;max-width:680px}
+  .hadith .ref{color:#cfe6d8;font-size:.85rem}
+
+  /* story */
+  .story{display:grid;gap:28px;align-items:center}
+  .story img{border-radius:var(--radius);aspect-ratio:3/4;object-fit:cover;width:100%}
+  .story p{margin:0 0 12px}
+  .note{background:var(--gold-soft);border-left:4px solid var(--gold);padding:12px 14px;border-radius:10px;font-size:.95rem}
+  @media (min-width:760px){.story{grid-template-columns:1fr 1.2fr}}
+
+  /* tracker */
+  .count{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
+  .pill{padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem}
+  .pill.done{background:var(--green-soft);color:var(--green)}
+  .pill.rem{background:var(--amber-soft);color:#9a5500}
+  .urgent{display:grid;gap:0;background:var(--card);border:2px solid var(--amber);border-radius:var(--radius);overflow:hidden;margin-bottom:26px}
+  .urgent img{width:100%;height:240px;object-fit:cover;object-position:50% 30%}
+  .urgent .body{padding:18px}
+  .urgent .tag{display:inline-block;background:var(--amber);color:#fff;font-weight:700;font-size:.78rem;padding:5px 10px;border-radius:6px;letter-spacing:.04em}
+  .urgent h3{margin:10px 0 4px;font-size:1.45rem}
+  .urgent .big{font-size:2.2rem;font-weight:700;color:var(--amber);line-height:1.1;margin:6px 0}
+  @media (min-width:760px){.urgent{grid-template-columns:1fr 1.2fr;align-items:center}.urgent img{height:360px}}
+  .cols{display:grid;gap:26px}
+  @media (min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+  .cols h3{margin:0 0 12px;font-size:1.1rem;display:flex;align-items:center;gap:8px}
+  .dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+  .list{display:grid;gap:10px}
+  .item{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;border-left:5px solid var(--green-2)}
+  .item.rem{border-left-color:var(--amber)}
+  .item img{width:64px;height:64px;object-fit:cover;border-radius:8px;flex:none}
+  .item .ph{width:64px;height:64px;border-radius:8px;flex:none;display:grid;place-items:center;font-size:1.6rem;background:var(--amber-soft)}
+  .item b{display:block;font-weight:600}
+  .item small{color:var(--muted)}
+
+  /* gallery + video */
+  .media{display:grid;gap:22px}
+  @media (min-width:860px){.media{grid-template-columns:340px 1fr;align-items:start}}
+  .media video{width:100%;border-radius:var(--radius);background:#000;aspect-ratio:9/16}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+  .gallery figure{margin:0;position:relative}
+  .gallery figcaption{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:.72rem;padding:2px 7px;border-radius:6px}
+
+  /* donate */
+  .donate{background:linear-gradient(180deg,var(--green) 0%,#08452c 100%);color:#fff}
+  .donate h2{color:#fff}
+  .donate .en{color:#cfe6d8}
+  .donate .paycard .en{color:var(--muted)}
+  .pay{display:grid;gap:18px;margin-top:22px}
+  @media (min-width:860px){.pay{grid-template-columns:1.1fr 1fr}}
+  .paycard{background:#fff;color:var(--ink);border-radius:var(--radius);padding:22px}
+  .ep-label{display:inline-block;background:var(--green-2);color:#fff;font-weight:700;letter-spacing:.06em;font-size:.85rem;padding:5px 12px;border-radius:6px}
+  .ep-num{font-size:clamp(2rem,9vw,2.8rem);font-weight:700;letter-spacing:.02em;margin:10px 0 2px;color:var(--green)}
+  .ep-title{color:var(--muted);margin:0 0 16px}
+  .ep-title .todo{background:#fff3cd;color:#7a5a00;padding:1px 6px;border-radius:5px;font-style:italic}
+  .copied{color:var(--green-2);font-weight:600;margin-left:8px;opacity:0;transition:opacity .2s}
+  .copied.on{opacity:1}
+  .bankcard{display:grid;gap:18px;align-items:center}
+  @media (min-width:860px){.bankcard{grid-column:1/-1;grid-template-columns:1fr auto}}
+  .bank{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 16px}
+  .bank dt{color:var(--muted);font-size:.92rem}
+  .bank dd{margin:0;font-weight:600}
+  .bank .iban{font-size:1.15rem;letter-spacing:.03em;color:#0a3d7a;word-break:break-word}
+  .qr{margin:0;text-align:center}
+  .qr img{width:200px;height:200px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .qr figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+  .steps{margin:0;padding-left:20px}
+  .steps li{margin-bottom:6px}
+  .apps{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+  .apps span{background:var(--gold-soft);border:1px solid #ecd9a0;border-radius:8px;padding:5px 10px;font-weight:600;font-size:.88rem}
+  .small-gift{margin:14px 0 18px;background:rgba(255,224,102,.14);border:1px dashed #ffe066;border-radius:12px;padding:12px 14px}
+  .small-gift b{color:#ffe066}
+  .small-gift p{margin:4px 0 0}
+  .small-gift strong{color:#ffe066}
+  .warn{margin-top:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;font-size:.95rem}
+
+  /* trust */
+  .trust{display:grid;gap:14px}
+  @media (min-width:760px){.trust{grid-template-columns:repeat(3,1fr)}}
+  .tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .tcard .ic{font-size:1.6rem}
+  .tcard h3{margin:6px 0 4px;font-size:1.05rem}
+  .tcard p{margin:0;color:var(--muted);font-size:.95rem}
+  .updates{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .updates h3{margin:0 0 10px}
+  .up{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+  .up:first-of-type{border-top:0}
+  .up time{flex:none;font-weight:600;color:var(--green);min-width:96px}
+  @media (max-width:520px){.up{flex-direction:column;gap:2px}}
+  .up.next time{color:#c06f00}
+  .up.stop time{color:#b03a2e}
+  .cement{background:#fff8ea;border:1px solid #f0d7a6;border-radius:12px;padding:14px;margin:4px 0 10px}
+  .cm-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+  .cm-top span{color:#c06f00;font-weight:600}
+  .cm-bar{height:14px;background:#f1e4c8;border-radius:99px;overflow:hidden}
+  .cm-bar i{display:block;height:100%;width:0;background:#e08a00;border-radius:99px;min-width:4px}
+  .cement small{display:block;margin-top:8px;color:var(--muted)}
+
+  footer{background:#0a2d1f;color:#cfe6d8;padding-block:34px;font-size:.92rem}
+  footer b{color:#fff}
+
+  /* sticky donate bar (mobile) */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);
+          padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+  .sticky .n{font-weight:700;color:var(--green);font-size:1.05rem;line-height:1.2}
+  .sticky .n small{display:block;color:var(--muted);font-weight:500;font-size:.75rem}
+  .sticky .btn{padding:11px 16px}
+  @media (min-width:860px){.sticky{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="place">📍 Moro Road, Dadu, Sindh, Pakistan</div>
+    <div class="banner">
+      <h1>1 saal se Allah ka ghar <span>mukammal hone ka muntazir hai</span></h1>
+    </div>
+    <p class="lead">Dadu ki is masjid ki imarat, minar aur chhat ban chuki hai, lekin kaam ruk gaya hai. Aap ke sadqe se Allah ka yeh ghar mukammal ho sakta hai.<br>
+      <span class="en" style="color:#d7e9de">A masjid in Dadu has been waiting a year to be completed. Your sadaqah can help finish it.</span></p>
+    <div class="btns">
+      <a class="btn btn-gold" href="#donate">🤲 Hissa dalen / Donate</a>
+      <a class="btn btn-ghost" href="#video">▶ Video dekhein</a>
+    </div>
+  </div>
+</header>
+
+<section class="hadith">
+  <div class="wrap">
+    <p class="ar">مَنْ بَنَى مَسْجِدًا لِلَّهِ بَنَى اللَّهُ لَهُ فِي الْجَنَّةِ مِثْلَهُ</p>
+    <p>"Jis ne Allah ke liye masjid banayi, Allah us ke liye Jannat mein waisa hi ghar banata hai."</p>
+    <p class="ref">Sahih Bukhari 450 · Sahih Muslim 533</p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <img src="img/minar.jpg" alt="Masjid ke minar aur saamne ka design" loading="lazy">
+    <div>
+      <span class="eyebrow">Kahani · Our story</span>
+      <h2>Ek adhoora khwab</h2>
+      <p>Mere marhoom behnoi ne yeh zameen khareedi aur apni jama-poonji se is masjid ki tameer shuru ki. Masjid mukammal hone se pehle hi un ka intiqal ho gaya.</p>
+      <p>Un ke baad ghar walon ne jitna ho saka kaam aage barhaya, lekin ab kaam ruk gaya hai. Kuch dukanon ka kiraya hi aamdani hai, jo masjid khulne ke baad pesh imam ki tankhwah mein jayega.</p>
+      <p class="en">My late brother-in-law bought this plot and began building the masjid with his own savings, but passed away before it was finished. The family carried the work as far as it could; now it has stopped.</p>
+      <div class="note"><b>Masjid abhi namaz ke liye nahi khuli.</b> Farsh, chhat aur baqi kaam ke baad hi khulegi, in sha Allah.</div>
+    </div>
+  </div>
+</section>
+
+<section id="kaam" style="padding-top:10px">
+  <div class="wrap">
+    <span class="eyebrow">Kaam ki report · Progress</span>
+    <h2>Kya ho chuka, kya baqi hai</h2>
+    <div class="count">
+      <span class="pill done">✔ 7 kaam ho chuke</span>
+      <span class="pill rem">⏳ 8 kaam baqi</span>
+    </div>
+
+    <div class="urgent">
+      <img src="img/gali.jpg" alt="Masjid ke andar aane wali gali, malba aur kacha farsh" loading="lazy">
+      <div class="body">
+        <span class="tag">ABHI SAB SE ZAROORI</span>
+        <h3>Lobby / andar aane wali gali ka farsh</h3>
+        <div class="big">20 bori cement</div>
+        <p>Masjid mein dakhil hone wali gali mein abhi farsh nahi, sirf malba hai. Is ka farsh pakka karne ke liye 20 bori cement chahiye.</p>
+        <p class="en">The entrance corridor has no floor yet. 20 bags of cement are needed to lay it.</p>
+        <a class="btn btn-green" href="#donate">Cement mein hissa dalen</a>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h3><span class="dot" style="background:var(--green-2)"></span> Ho chuka hai <span class="en">· Done</span></h3>
+        <div class="list">
+          <div class="item"><img src="img/exterior.jpg" alt="" loading="lazy"><div><b>Imarat, minar aur design</b><small>Building, minarets, front</small></div></div>
+          <div class="item"><img src="img/chhat.jpg" alt="" loading="lazy"><div><b>Lohe ke girder par chhat</b><small>Roof on iron girders</small></div></div>
+          <div class="item"><img src="img/mehrab.jpg" alt="" loading="lazy"><div><b>Mehrab par tiles</b><small>Mehrab wall tiled</small></div></div>
+          <div class="item"><img src="img/wiring.jpg" alt="" loading="lazy"><div><b>Wiring aur switch board</b><small>Electrical wiring</small></div></div>
+          <div class="item"><img src="img/gate.jpg" alt="" loading="lazy"><div><b>Lohe ka gate aur khidkiyon ke frame</b><small>Iron gate, window frames</small></div></div>
+          <div class="item"><img src="img/wazu.jpg" alt="" loading="lazy"><div><b>Wazu khana: pipes, motor, tanki, naali</b><small>Wudu plumbing</small></div></div>
+          <div class="item"><img src="img/sehan.jpg" alt="" loading="lazy"><div><b>Sehan mein kacha farsh</b><small>Courtyard base floor</small></div></div>
+        </div>
+      </div>
+      <div>
+        <h3><span class="dot" style="background:var(--amber)"></span> Abhi baqi hai <span class="en">· Still needed</span></h3>
+        <div class="list">
+          <div class="item rem"><img src="img/gali.jpg" alt="" loading="lazy"><div><b>Gali ka farsh: 20 bori cement</b><small>Entrance corridor floor</small></div></div>
+          <div class="item rem"><img src="img/hall.jpg" alt="" loading="lazy"><div><b>Hall aur sehan ka marble farsh</b><small>Marble flooring</small></div></div>
+          <div class="item rem"><div class="ph">🏛️</div><div><b>False ceiling</b><small>Ceiling under the roof</small></div></div>
+          <div class="item rem"><div class="ph">🎨</div><div><b>Paint, andar aur bahar</b><small>Paint inside and out</small></div></div>
+          <div class="item rem"><div class="ph">💡</div><div><b>Pankhe aur lights</b><small>Fans and lights</small></div></div>
+          <div class="item rem"><div class="ph">🪟</div><div><b>Khidkiyon ke sheeshe aur jaali</b><small>Window glass and mesh</small></div></div>
+          <div class="item rem"><div class="ph">🚰</div><div><b>Wazu khana tiles aur tootian</b><small>Wudu tiles and taps</small></div></div>
+          <div class="item rem"><div class="ph">📢</div><div><b>Loud speaker system</b><small>Sound system for azaan</small></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video" style="padding-top:10px">
+  <div class="wrap">
+    <span class="eyebrow">Video aur tasveerein · See it yourself</span>
+    <h2>Masjid ka haal apni aankhon se dekhein</h2>
+    <div class="media" style="margin-top:16px">
+      <video src="video/masjid-report.mp4" poster="img/poster.jpg" controls preload="none" playsinline></video>
+      <div>
+        <div class="gallery">
+          <figure><img src="img/exterior.jpg" alt="Masjid ki imarat" loading="lazy"><figcaption>Imarat</figcaption></figure>
+          <figure><img src="img/mehrab.jpg" alt="Mehrab" loading="lazy"><figcaption>Mehrab</figcaption></figure>
+          <figure><img src="img/hall.jpg" alt="Hall ka kacha farsh" loading="lazy"><figcaption>Hall</figcaption></figure>
+          <figure><img src="img/sehan.jpg" alt="Sehan" loading="lazy"><figcaption>Sehan</figcaption></figure>
+          <figure><img src="img/wazu.jpg" alt="Wazu khana" loading="lazy"><figcaption>Wazu khana</figcaption></figure>
+          <figure><img src="img/gali.jpg" alt="Andar ki gali" loading="lazy"><figcaption>Gali</figcaption></figure>
+        </div>
+        <p style="margin-top:14px">Mazeed videos, presentation aur English report:<br>
+          <a href="https://drive.google.com/drive/folders/1_mji5OxczXA02-x5dPBFpKMKZA6NXVI4" target="_blank" rel="noopener">📁 Google Drive folder kholen</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="donate" class="donate">
+  <div class="wrap">
+    <span class="eyebrow">Hissa dalen · Donate</span>
+    <h2>Allah ke ghar ki tameer mein shareek hon</h2>
+    <p class="en">Any amount helps. Sadaqah / lillah only, not zakat.</p>
+    <div class="small-gift">
+      <b>Zyada nahi de sakte? Koi baat nahi.</b>
+      <p>Aap <strong>5 PKR</strong> ya <strong>10 PKR</strong> bhej kar bhi is masjid mein hissa daal sakte hain. Allah ke ghar ki ek eent mein bhi aap ka hissa ho, yahi bohat hai. Thoda dein, magar zaroor dein.</p>
+    </div>
+
+    <div class="pay">
+      <div class="paycard">
+        <span class="ep-label">EASYPAISA</span>
+        <div class="ep-num" id="epnum">0321-3458570</div>
+        <p class="ep-title">Account title: <strong>Khuda Bux</strong></p>
+        <button class="btn btn-green" id="copybtn" type="button">📋 Number copy karein</button><span class="copied" id="copied">Copy ho gaya ✔</span>
+        <ol class="steps" style="margin-top:16px">
+          <li>Easypaisa ya kisi bhi bank app mein <b>"Send Money" → Easypaisa</b> chunein.</li>
+          <li>Number <b>0321-3458570</b> likhein aur naam check kar lein.</li>
+          <li>Raqam bhej kar screenshot WhatsApp par bhej dein, taake hum shukriya ada kar sakein.</li>
+        </ol>
+      </div>
+      <div class="paycard bankcard">
+        <div>
+          <span class="ep-label" style="background:#0a3d7a">BANK TRANSFER · RAAST</span>
+          <dl class="bank">
+            <dt>Account title</dt><dd><strong>KHUDA BUX BABAR</strong></dd>
+            <dt>Bank</dt><dd>Bank AL Habib Limited</dd>
+            <dt>Account no.</dt><dd>11480081009816015</dd>
+            <dt>IBAN</dt><dd class="iban" id="iban">PK05 BAHL 1148 0081 0098 1601</dd>
+          </dl>
+          <button class="btn btn-green" id="ibanbtn" type="button">📋 IBAN copy karein</button><span class="copied" id="ibancopied">Copy ho gaya ✔</span>
+          <p class="en" style="margin:14px 0 0">Kisi bhi Pakistani bank app mein "Send Money → IBAN / Raast" chunein, ya QR code scan karein. Bank transfer from abroad: use the IBAN above.</p>
+        </div>
+        <figure class="qr">
+          <img src="img/bank-qr.png" alt="Bank AL Habib Raast QR code, KHUDA BUX BABAR" width="220" height="220">
+          <figcaption>Bank app se scan karein</figcaption>
+        </figure>
+      </div>
+      <div class="paycard">
+        <span class="ep-label" style="background:var(--gold);color:#1b1404">BAHAR SE · FROM ABROAD</span>
+        <h3 style="margin:12px 0 4px">UK, USA, Gulf ya kahin se bhi</h3>
+        <p style="margin:0 0 6px">Money transfer app mein <b>Pakistan → Easypaisa (mobile wallet)</b> chunein aur upar wala number likhein. Paise aksar minton mein pohanch jaate hain.</p>
+        <div class="apps"><span>Remitly</span><span>Western Union</span><span>WorldRemit</span><span>Taptap Send</span><span>ACE Money Transfer</span></div>
+        <p class="en" style="margin:0">Choose Pakistan → Easypaisa wallet in your transfer app and enter 0321-3458570. Fees and exchange rate are shown before you send.</p>
+        <h4 style="margin:18px 0 4px">Ya seedha bank account mein · Or to the bank account</h4>
+        <p style="margin:0 0 4px">Transfer app mein <b>Pakistan → Bank deposit</b> chunein aur yeh details likhein:</p>
+        <dl class="bank" style="margin:8px 0 0">
+          <dt>Account title</dt><dd><strong>KHUDA BUX BABAR</strong></dd>
+          <dt>Bank</dt><dd>Bank AL Habib Limited</dd>
+          <dt>Account no.</dt><dd>11480081009816015</dd>
+          <dt>IBAN</dt><dd class="iban">PK05 BAHL 1148 0081 0098 1601</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="warn">⚠️ Sirf <b>sadqa / lillah</b> qubool hai, <b>zakat nahi</b>. Har raqam isi masjid ki tameer par lagegi, aur us ki raseed is page par lagayi jayegi.</div>
+  </div>
+</section>
+
+<section id="bharosa">
+  <div class="wrap">
+    <span class="eyebrow">Bharosa · Transparency</span>
+    <h2>Aap ka paisa kahan lagega, aap dekhenge</h2>
+    <div class="trust" style="margin-top:16px">
+      <div class="tcard"><div class="ic">🧾</div><h3>Har kharche ki raseed</h3><p>Cement, marble, pankhe: jo bhi khareeda jayega, us ki raseed ki tasveer yahan lagegi.</p></div>
+      <div class="tcard"><div class="ic">📹</div><h3>Live video</h3><p>Aap chahein to kaam ke dauran WhatsApp par live video dekh sakte hain.</p></div>
+      <div class="tcard"><div class="ic">📍</div><h3>Asal jagah</h3><p>Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh. Aa kar khud dekh sakte hain.</p></div>
+    </div>
+
+    <div class="updates" id="updates">
+      <h3>Updates · Kaam ka haal</h3>
+
+      <div class="cement">
+        <div class="cm-top"><b>Cement ki boriyan mili</b><span><strong id="cmGot">0</strong> / 20 bori</span></div>
+        <div class="cm-bar"><i id="cmFill"></i></div>
+        <small>Har bori milne par yeh hissa update hoga. 20 poori hote hi gali ka kaam shuru.</small>
+      </div>
+
+      <div class="up next"><time>Agla qadam</time><div><b>20 bori cement milte hi kaam dobara shuru hoga.</b> Pehle andar aane wali gali ka farsh pakka kiya jayega. Kaam shuru hone ki tasveeren, video aur cement ki raseed isi jagah lagengi.</div></div>
+      <div class="up"><time>Dec 2026</time><div>Masjid mukammal karne ke liye appeal shuru ki: yeh website, video aur Easypaisa number.</div></div>
+      <div class="up stop"><time>1 saal se</time><div><b>Kaam ruka hua hai.</b> Paise khatam hone ki wajah se takreeban ek saal se koi naya kaam nahi hua. Masjid isi haal mein khadi hai.</div></div>
+      <div class="up"><time>Pehle</time><div>Imarat, minar, lohe ke girder par chhat, mehrab ki tiles, wiring, wazu khana (motor, tanki, naali) aur sehan ka kacha farsh: yeh sab kaam mukammal ho chuka hai.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Rabta · Contact</b><br>
+      Khuda Bux Babar · WhatsApp: +92 315 3429198<br>
+      <a href="https://wa.me/923153429198?text=Assalam%20o%20Alaikum%2C%20main%20masjid%20ki%20tameer%20ke%20baare%20mein%20baat%20karna%20chahta%20hoon." target="_blank" rel="noopener" style="color:#ffe066">WhatsApp par message karein →</a></p>
+    <p style="margin:0">JazakAllahu khairan. Allah aap ke sadqe ko qubool farmaye.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="n">0321-3458570<small>Easypaisa · sadqa / lillah</small></div>
+  <a class="btn btn-gold" href="#donate">🤲 Donate</a>
+</div>
+
+<script>
+  /* CEMENT: jitni boriyan mil chuki hain, sirf yeh number badlein */
+  var CEMENT_MILI = 0, CEMENT_CHAHIYE = 20;
+  (function(){
+    var n=Math.max(0,Math.min(CEMENT_MILI,CEMENT_CHAHIYE));
+    document.getElementById('cmGot').textContent=n;
+    document.getElementById('cmFill').style.width=(n/CEMENT_CHAHIYE*100)+'%';
+  })();
+  (function(){
+    var b=document.getElementById('ibanbtn'), ok=document.getElementById('ibancopied'), v='PK05BAHL1148008100981601';
+    function done(){ok.classList.add('on');setTimeout(function(){ok.classList.remove('on')},2000);}
+    function fb(){var t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(t);}
+    b.addEventListener('click',function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(done,fb);}else{fb();}});
+  })();
+  (function(){
+    var btn=document.getElementById('copybtn'), ok=document.getElementById('copied');
+    btn.addEventListener('click',function(){
+      var num='03213458570';
+      function done(){ok.classList.add('on');setTimeout(function(){ok.classList.remove('on')},2000);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(num).then(done,fallback);}else{fallback();}
+      function fallback(){var t=document.createElement('textarea');t.value=num;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(t);}
+    });
+  })();
+</script>
+</body>
+</html>
