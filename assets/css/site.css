@@ -184,7 +184,9 @@ html[dir="rtl"] .bank dd{text-align:end}
 .apps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .apps span{background:var(--ivory);border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-size:.86rem;font-weight:600;font-family:var(--font)}
 .confirm{display:grid;gap:12px;margin-top:16px}
-.wa-btn{background:#1f8f4e;color:#fff}
+.wa-btn{background:#1f8f4e;color:#fff;justify-self:start}
+.wa-num{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:1.05rem}
+.wa-num b{font-family:var(--font)}
 
 /* media */
 .media{display:grid;gap:16px}
