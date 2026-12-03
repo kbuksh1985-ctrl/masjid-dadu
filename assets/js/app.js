@@ -22,10 +22,7 @@
     var q = new URLSearchParams(location.search).get('lang');
     if (q && LANGS.indexOf(q) >= 0) return q;
     try { var s = localStorage.getItem('masjidLang'); if (s && LANGS.indexOf(s) >= 0) return s; } catch (e) {}
-    var n = (navigator.language || '').toLowerCase();
-    if (n.indexOf('ar') === 0) return 'ar';
-    if (n.indexOf('en') === 0 && n !== 'en-pk' && n !== 'en-in') return 'en';
-    return 'rur';
+    return 'rur';   // always open in Roman Urdu; visitors switch with the language menu
   }
   function t(key, vars) {
     var s = I18N[lang] && key in I18N[lang] ? I18N[lang][key] : (I18N.en[key] !== undefined ? I18N.en[key] : (I18N.rur[key] !== undefined ? I18N.rur[key] : key));

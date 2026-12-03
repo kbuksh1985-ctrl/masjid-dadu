@@ -55,7 +55,8 @@ html[dir="rtl"] .eyebrow{letter-spacing:0;text-transform:none;font-size:.9rem}
 .nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
 .nav a:hover{color:var(--emerald)}
 .lang{margin-inline-start:auto;display:flex;align-items:center;gap:6px}
-.lang select{font:inherit;font-size:.95rem;min-height:40px;padding:4px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.lang .globe{color:var(--green,#0b6b3a);flex:none}
+.lang select{font:inherit;font-size:.95rem;font-weight:600;min-height:40px;padding:4px 8px;border:2px solid var(--green,#0b6b3a);border-radius:10px;background:#fff;color:var(--ink)}
 @media(min-width:900px){.nav{display:flex}.lang{margin-inline-start:12px}}
 
 /* hero */
