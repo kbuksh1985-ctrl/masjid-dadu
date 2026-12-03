@@ -1,0 +1,27 @@
+{
+  "_readme": "Campaign settings. Change lastUpdated whenever you change any data file. Use null for anything not yet confirmed: the site then shows 'awaiting confirmation' instead of a number.",
+  "lastUpdated": "2026-12-03",
+  "status": "fundraising",
+  "currentPhase": "P1",
+  "currency": "PKR",
+  "openingBalancePKR": null,
+  "suggestedAmountsPKR": [5, 10, 100, 500, 1000, 5000],
+  "zakatAccepted": false,
+  "registeredCharity": false,
+  "contact": {
+    "name": "Khuda Bux Babar",
+    "whatsapp": "923153429198",
+    "whatsappDisplay": "+92 315 3429198"
+  },
+  "driveFolder": "https://drive.google.com/drive/folders/1_mji5OxczXA02-x5dPBFpKMKZA6NXVI4",
+  "siteUrl": "https://kbuksh1985-ctrl.github.io/masjid-dadu/",
+  "completedWork": [
+    { "id": "W1", "img": "exterior", "title": { "rur": "Imarat, minar aur saamne ka design", "en": "Building, minarets and front design", "ur": "عمارت، مینار اور سامنے کا ڈیزائن", "ar": "المبنى والمآذن والواجهة" } },
+    { "id": "W2", "img": "chhat", "title": { "rur": "Lohe ke girder par chhat (dhancha)", "en": "Structural roof on iron girders", "ur": "لوہے کے گارڈر پر چھت (ڈھانچہ)", "ar": "السقف الإنشائي على عوارض حديدية" } },
+    { "id": "W3", "img": "mehrab", "title": { "rur": "Mehrab par tiles", "en": "Mehrab wall tiled", "ur": "محراب پر ٹائلیں", "ar": "تبليط جدار المحراب" } },
+    { "id": "W4", "img": "wiring", "title": { "rur": "Bijli ki wiring aur switch board", "en": "Electrical wiring and switch boards", "ur": "بجلی کی وائرنگ اور سوئچ بورڈ", "ar": "التمديدات الكهربائية ولوحات المفاتيح" } },
+    { "id": "W5", "img": "gate", "title": { "rur": "Lohe ka gate aur khidkiyon ke frame", "en": "Iron gate and window frames", "ur": "لوہے کا گیٹ اور کھڑکیوں کے فریم", "ar": "البوابة الحديدية وإطارات النوافذ" } },
+    { "id": "W6", "img": "wazu", "title": { "rur": "Wazu khana: pipe, motor, tanki aur naali", "en": "Wudu area: pipes, motor, water tank and drain", "ur": "وضو خانہ: پائپ، موٹر، ٹینکی اور نالی", "ar": "مكان الوضوء: الأنابيب والمضخة والخزان والتصريف" } },
+    { "id": "W7", "img": "sehan", "title": { "rur": "Sehan ka kacha farsh", "en": "Courtyard base floor (unfinished)", "ur": "صحن کا کچا فرش", "ar": "أرضية الفناء الأساسية (غير مكتملة)" } }
+  ]
+}

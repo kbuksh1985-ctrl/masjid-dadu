@@ -1,1 +1,10 @@
 img/gali-old.jpg
+# Private records never go in this public repo.
+private/
+*private*.json
+*-private.*
+donors*.csv
+screenshots/
+*.xlsx
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+{
+  "_readme": "Money spent from donations, plus supplier quotations. kind: expense (counts in totals) | quotation (never counts). docType: invoice | receipt | quotation. totalPKR must equal qty x unitCostPKR when both are given. doc: path to a REDACTED receipt image or PDF under receipts/, or null.",
+  "expenses": []
+}

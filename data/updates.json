@@ -1,0 +1,45 @@
+{
+  "_readme": "Construction and campaign updates, any order (the site sorts newest first). date: YYYY-MM-DD, or YYYY-MM when only the month is known. category: launched | milestone | sponsored | purchased | delivered | started | in_progress | completed | stopped | next. Only real events.",
+  "updates": [
+    {
+      "date": "2026-12", "category": "next", "phase": "P1", "photos": [],
+      "title": { "rur": "Agla qadam: 20 bori cement", "en": "Next step: 20 bags of cement", "ur": "اگلا قدم: سیمنٹ کی 20 بوریاں", "ar": "الخطوة التالية: 20 كيس إسمنت" },
+      "body": {
+        "rur": "Kaam ab andar aane wali gali ke farsh se dobara shuru karna hai. Cement milne par us ki raseed, tasveeren aur video yahan lagengi.",
+        "en": "Work is to restart with the entrance corridor floor. When the cement arrives, its receipt, photos and video will be posted here.",
+        "ur": "کام اب اندر آنے والی گلی کے فرش سے دوبارہ شروع کرنا ہے۔ سیمنٹ ملنے پر اس کی رسید، تصویریں اور ویڈیو یہاں لگیں گی۔",
+        "ar": "سيُستأنف العمل بأرضية الممر المؤدي إلى المسجد. عند وصول الإسمنت ستُنشر هنا فاتورته وصوره ومقطع فيديو."
+      }
+    },
+    {
+      "date": "2026-12", "category": "launched", "phase": null, "photos": [],
+      "title": { "rur": "Appeal shuru hui", "en": "Appeal launched", "ur": "اپیل شروع ہوئی", "ar": "انطلاق النداء" },
+      "body": {
+        "rur": "Masjid mukammal karne ke liye yeh website, video aur Easypaisa number ke saath appeal shuru ki gayi.",
+        "en": "The appeal to complete the masjid started, with this website, a video and the Easypaisa number.",
+        "ur": "مسجد مکمل کرنے کے لیے یہ ویب سائٹ، ویڈیو اور ایزی پیسہ نمبر کے ساتھ اپیل شروع کی گئی۔",
+        "ar": "بدأ نداء إكمال المسجد عبر هذا الموقع ومقطع فيديو ورقم إيزي بيسه."
+      }
+    },
+    {
+      "date": null, "category": "stopped", "phase": null, "photos": [],
+      "title": { "rur": "Takreeban ek saal se kaam ruka hua", "en": "Work stopped for about a year", "ur": "تقریباً ایک سال سے کام رکا ہوا", "ar": "توقّف العمل منذ قرابة عام" },
+      "body": {
+        "rur": "Paise khatam hone ki wajah se takreeban ek saal se koi naya kaam nahi hua.",
+        "en": "With the funds used up, no new work has been done for about a year.",
+        "ur": "پیسے ختم ہونے کی وجہ سے تقریباً ایک سال سے کوئی نیا کام نہیں ہوا۔",
+        "ar": "بسبب نفاد المال لم يُنجز أي عمل جديد منذ قرابة عام."
+      }
+    },
+    {
+      "date": null, "category": "completed", "phase": null, "photos": ["exterior", "mehrab", "wazu"],
+      "title": { "rur": "Pehle ho chuka kaam", "en": "Work completed earlier", "ur": "پہلے ہو چکا کام", "ar": "أعمال أُنجزت سابقًا" },
+      "body": {
+        "rur": "Imarat, minar, lohe ke girder par chhat, mehrab ki tiles, wiring, gate, khidkiyon ke frame, wazu khana ka plumbing aur sehan ka kacha farsh: yeh kaam marhoom ki jama-poonji aur ghar walon ki koshish se hua.",
+        "en": "The building, minarets, roof on iron girders, mehrab tiles, wiring, gate, window frames, wudu plumbing and the courtyard base floor were paid for by the late founder's savings and the family's efforts.",
+        "ur": "عمارت، مینار، لوہے کے گارڈر پر چھت، محراب کی ٹائلیں، وائرنگ، گیٹ، کھڑکیوں کے فریم، وضو خانے کا پلمبنگ اور صحن کا کچا فرش: یہ کام مرحوم کی جمع پونجی اور گھر والوں کی کوشش سے ہوا۔",
+        "ar": "المبنى والمآذن والسقف على العوارض الحديدية وبلاط المحراب والتمديدات الكهربائية والبوابة وإطارات النوافذ وتمديدات الوضوء وأرضية الفناء الأساسية، كلها أُنجزت من مدخرات المؤسس رحمه الله وجهود أسرته."
+      }
+    }
+  ]
+}

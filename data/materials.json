@@ -1,0 +1,61 @@
+{
+  "_readme": "Items people can sponsor. requiredQty and unitCostPKR stay null until confirmed (a real quotation). log records what physically happened: type purchased | delivered, with qty, date and a ref. In-kind gifts (someone gives bags, not money) go in donations.json with type 'in_kind', item and qty, never here.",
+  "items": [
+    {
+      "id": "cement", "phase": "P1", "icon": "bag", "img": "gali", "requiredQty": 20, "unitCostPKR": null,
+      "title": { "rur": "Cement ki bori", "en": "Bag of cement", "ur": "سیمنٹ کی بوری", "ar": "كيس إسمنت" },
+      "unit": { "rur": "bori", "en": "bags", "ur": "بوریاں", "ar": "أكياس" },
+      "desc": { "rur": "Andar aane wali gali ke farsh ke liye.", "en": "For the entrance corridor floor.", "ur": "اندر آنے والی گلی کے فرش کے لیے۔", "ar": "لأرضية الممر المؤدي إلى المسجد." },
+      "log": []
+    },
+    {
+      "id": "marble", "phase": "P2", "icon": "tiles", "img": "hall", "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Marble farsh", "en": "Marble flooring", "ur": "ماربل فرش", "ar": "أرضية رخامية" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Hall aur sehan ke liye.", "en": "For the prayer hall and courtyard.", "ur": "ہال اور صحن کے لیے۔", "ar": "لقاعة الصلاة والفناء." },
+      "log": []
+    },
+    {
+      "id": "ceiling", "phase": "P3", "icon": "ceiling", "img": "chhat", "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "False ceiling", "en": "False ceiling", "ur": "فالس سیلنگ", "ar": "السقف المستعار" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Chhat ke neeche andar ki ceiling.", "en": "The interior ceiling under the roof.", "ur": "چھت کے نیچے اندر کی سیلنگ۔", "ar": "السقف الداخلي تحت السقف الإنشائي." },
+      "log": []
+    },
+    {
+      "id": "paint", "phase": "P4", "icon": "paint", "img": null, "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Paint", "en": "Paint", "ur": "رنگ", "ar": "الدهان" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Andar aur bahar ki deewaron ke liye.", "en": "For the inside and outside walls.", "ur": "اندر اور باہر کی دیواروں کے لیے۔", "ar": "للجدران الداخلية والخارجية." },
+      "log": []
+    },
+    {
+      "id": "fans", "phase": "P5", "icon": "fan", "img": null, "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Pankhe aur lights", "en": "Fans and lights", "ur": "پنکھے اور لائٹیں", "ar": "المراوح والإنارة" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Namaz ke hall ke liye.", "en": "For the prayer hall.", "ur": "نماز کے ہال کے لیے۔", "ar": "لقاعة الصلاة." },
+      "log": []
+    },
+    {
+      "id": "glass", "phase": "P6", "icon": "window", "img": null, "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Khidkiyon ke sheeshe aur jaali", "en": "Window glass and mesh", "ur": "کھڑکیوں کے شیشے اور جالی", "ar": "زجاج النوافذ والشبك" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Lage hue frame ke liye.", "en": "For the frames already fitted.", "ur": "لگے ہوئے فریموں کے لیے۔", "ar": "للإطارات المركّبة." },
+      "log": []
+    },
+    {
+      "id": "wudu", "phase": "P7", "icon": "tap", "img": "wazu", "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Wazu khana tiles aur tootiyan", "en": "Wudu tiles and taps", "ur": "وضو خانہ ٹائلیں اور ٹونٹیاں", "ar": "بلاط وصنابير الوضوء" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Wazu khana mukammal karne ke liye.", "en": "To finish the wudu area.", "ur": "وضو خانہ مکمل کرنے کے لیے۔", "ar": "لإكمال مكان الوضوء." },
+      "log": []
+    },
+    {
+      "id": "sound", "phase": "P8", "icon": "speaker", "img": null, "requiredQty": null, "unitCostPKR": null,
+      "title": { "rur": "Loud speaker system", "en": "Sound system", "ur": "لاؤڈ اسپیکر سسٹم", "ar": "نظام الصوت" },
+      "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
+      "desc": { "rur": "Azaan ke liye.", "en": "For the azaan.", "ur": "اذان کے لیے۔", "ar": "للأذان." },
+      "log": []
+    }
+  ]
+}

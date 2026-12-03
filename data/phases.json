@@ -1,0 +1,58 @@
+{
+  "_readme": "Construction phases. status: upcoming | fundraising | funded | purchased | in_progress | completed. targetPKR, completionPct and completedOn stay null until confirmed. Only one phase should be 'fundraising' at a time; set campaign.json currentPhase to it.",
+  "phases": [
+    {
+      "id": "P1", "order": 1, "status": "fundraising", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": "gali", "photos": ["gali"], "quotations": [], "receipts": [],
+      "title": { "rur": "Andar aane wali gali ka farsh", "en": "Entrance corridor floor", "ur": "اندر آنے والی گلی کا فرش", "ar": "أرضية الممر المؤدي إلى المسجد" },
+      "desc": {
+        "rur": "Masjid mein dakhil hone wali gali mein abhi farsh nahi, sirf malba hai. Pehli zaroorat 20 bori cement hai.",
+        "en": "The corridor into the masjid has no floor yet, only rubble. The first need is 20 bags of cement.",
+        "ur": "مسجد میں داخل ہونے والی گلی میں ابھی فرش نہیں، صرف ملبہ ہے۔ پہلی ضرورت سیمنٹ کی 20 بوریاں ہیں۔",
+        "ar": "الممر المؤدي إلى المسجد بلا أرضية حتى الآن، وفيه ركام فقط. الحاجة الأولى 20 كيس إسمنت."
+      }
+    },
+    {
+      "id": "P2", "order": 2, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": "hall", "photos": ["hall", "sehan"], "quotations": [], "receipts": [],
+      "title": { "rur": "Hall aur sehan ka marble farsh", "en": "Marble flooring: prayer hall and courtyard", "ur": "ہال اور صحن کا ماربل فرش", "ar": "أرضية رخامية لقاعة الصلاة والفناء" },
+      "desc": { "rur": "Namaz ke hall aur sehan mein abhi kacha farsh hai.", "en": "The prayer hall and courtyard still have a bare base floor.", "ur": "نماز کے ہال اور صحن میں ابھی کچا فرش ہے۔", "ar": "قاعة الصلاة والفناء ما زالت أرضيتهما خامًا." }
+    },
+    {
+      "id": "P3", "order": 3, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": "chhat", "photos": ["chhat"], "quotations": [], "receipts": [],
+      "title": { "rur": "False ceiling", "en": "False ceiling", "ur": "فالس سیلنگ", "ar": "السقف المستعار" },
+      "desc": { "rur": "Chhat ka dhancha lohe ke girder par ban chuka hai. Us ke neeche andar ki false ceiling abhi baqi hai.", "en": "The structural roof on iron girders is built. The interior false ceiling beneath it is still to do.", "ur": "چھت کا ڈھانچہ لوہے کے گارڈر پر بن چکا ہے۔ اس کے نیچے اندر کی فالس سیلنگ ابھی باقی ہے۔", "ar": "السقف الإنشائي على العوارض الحديدية مكتمل، ويبقى السقف المستعار الداخلي تحته." }
+    },
+    {
+      "id": "P4", "order": 4, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": null, "icon": "paint", "photos": [], "quotations": [], "receipts": [],
+      "title": { "rur": "Paint, andar aur bahar", "en": "Paint, inside and outside", "ur": "رنگ، اندر اور باہر", "ar": "الدهان من الداخل والخارج" },
+      "desc": { "rur": "Deewaron par abhi rang nahi hua.", "en": "The walls have not been painted yet.", "ur": "دیواروں پر ابھی رنگ نہیں ہوا۔", "ar": "لم تُدهن الجدران بعد." }
+    },
+    {
+      "id": "P5", "order": 5, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": null, "icon": "fan", "photos": [], "quotations": [], "receipts": [],
+      "title": { "rur": "Pankhe aur lights", "en": "Fans and lights", "ur": "پنکھے اور لائٹیں", "ar": "المراوح والإنارة" },
+      "desc": { "rur": "Wiring ho chuki hai; pankhe aur lights lagna baqi hain.", "en": "Wiring is done; fans and lights are still to be fitted.", "ur": "وائرنگ ہو چکی ہے؛ پنکھے اور لائٹیں لگنا باقی ہیں۔", "ar": "التمديدات جاهزة، وتبقى المراوح والمصابيح." }
+    },
+    {
+      "id": "P6", "order": 6, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": null, "icon": "window", "photos": [], "quotations": [], "receipts": [],
+      "title": { "rur": "Khidkiyon ke sheeshe aur jaali", "en": "Window glass and mesh", "ur": "کھڑکیوں کے شیشے اور جالی", "ar": "زجاج النوافذ والشبك" },
+      "desc": { "rur": "Frame lag chuke hain; sheeshe aur jaali baqi hain.", "en": "Frames are fitted; glass and mesh are still needed.", "ur": "فریم لگ چکے ہیں؛ شیشے اور جالی باقی ہیں۔", "ar": "الإطارات مركّبة، ويبقى الزجاج والشبك." }
+    },
+    {
+      "id": "P7", "order": 7, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": "wazu", "photos": ["wazu"], "quotations": [], "receipts": [],
+      "title": { "rur": "Wazu khana: tiles aur tootiyan", "en": "Wudu area: tiles and taps", "ur": "وضو خانہ: ٹائلیں اور ٹونٹیاں", "ar": "مكان الوضوء: البلاط والصنابير" },
+      "desc": { "rur": "Pipe, motor, tanki aur naali lag chuke hain; tiles aur tootiyan baqi hain.", "en": "Pipes, motor, tank and drain are in; tiles and taps remain.", "ur": "پائپ، موٹر، ٹینکی اور نالی لگ چکے ہیں؛ ٹائلیں اور ٹونٹیاں باقی ہیں۔", "ar": "الأنابيب والمضخة والخزان والتصريف جاهزة، ويبقى البلاط والصنابير." }
+    },
+    {
+      "id": "P8", "order": 8, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
+      "img": null, "icon": "speaker", "photos": [], "quotations": [], "receipts": [],
+      "title": { "rur": "Azaan ke liye loud speaker system", "en": "Sound system for the azaan", "ur": "اذان کے لیے لاؤڈ اسپیکر سسٹم", "ar": "نظام الصوت للأذان" },
+      "desc": { "rur": "Abhi koi sound system nahi.", "en": "There is no sound system yet.", "ur": "ابھی کوئی ساؤنڈ سسٹم نہیں۔", "ar": "لا يوجد نظام صوت حتى الآن." }
+    }
+  ]
+}

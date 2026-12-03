@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kbuksh1985-ctrl.github.io/masjid-dadu/sitemap.xml
