@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ur-Latn" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-i18n="meta.title">Dadu ki adhoori masjid mukammal karne mein madad karein</title>
+<title data-i18n="meta.title">Help complete an unfinished masjid in Dadu</title>
 <meta name="description" content="A masjid in Dadu, Sindh, Pakistan stopped halfway after its founder passed away. First need: 20 bags of cement for the entrance corridor floor. Open accounts, receipts and photos. Sadaqah / lillah only.">
 <link rel="canonical" href="https://kbuksh1985-ctrl.github.io/masjid-dadu/">
 <meta name="theme-color" content="#0d5c3f">
@@ -49,25 +49,25 @@
   <symbol id="i-link" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
 </svg>
 
-<a class="skip" href="#donate" data-i18n="skip">Seedha donation par jayen</a>
+<a class="skip" href="#donate" data-i18n="skip">Skip to donation details</a>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#i-mosque"/></svg><span>Masjid Dadu</span></a>
     <nav class="nav" aria-label="Main">
-      <a href="#story" data-i18n="nav.story">Kahani</a>
-      <a href="#campaign" data-i18n="nav.campaign">Abhi ki zaroorat</a>
-      <a href="#progress" data-i18n="nav.progress">Kaam</a>
-      <a href="#donate" data-i18n="nav.donate">Hissa dalen</a>
-      <a href="#verify" data-i18n="nav.verify">Tasdeeq</a>
-      <a href="#faq" data-i18n="nav.faq">Sawal</a>
+      <a href="#story" data-i18n="nav.story">Story</a>
+      <a href="#campaign" data-i18n="nav.campaign">Current need</a>
+      <a href="#progress" data-i18n="nav.progress">Progress</a>
+      <a href="#donate" data-i18n="nav.donate">Donate</a>
+      <a href="#verify" data-i18n="nav.verify">Verify</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
     </nav>
     <div class="lang">
-      <label for="langSel" class="sr-only" data-i18n="lang.label">Zaban</label>
+      <label for="langSel" class="sr-only" data-i18n="lang.label">Language</label>
       <svg class="globe" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
       <select id="langSel">
-        <option value="rur">Roman Urdu</option>
         <option value="en">English</option>
+        <option value="rur">Roman Urdu</option>
         <option value="ur" lang="ur" dir="rtl">اردو</option>
         <option value="ar" lang="ar" dir="rtl">العربية</option>
       </select>
@@ -85,11 +85,11 @@
   </div>
   <div class="wrap">
     <span class="place"><svg width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="hero.place">Moro Road, Dadu, Sindh, Pakistan</span></span>
-    <h1 id="h1"><span class="a" data-i18n="hero.h1a">1 saal se Allah ka ghar</span> <span data-i18n="hero.h1b">mukammal hone ka muntazir hai</span></h1>
-    <p class="lead" data-i18n="hero.lead">Dadu ki is masjid ki imarat, minar aur chhat ka dhancha ban chuka hai, lekin paise khatam hone se kaam ruk gaya hai. Pehli zaroorat: andar aane wali gali ke farsh ke liye 20 bori cement.</p>
+    <h1 id="h1"><span class="a" data-i18n="hero.h1a">Help complete</span> <span data-i18n="hero.h1b">an unfinished masjid in Dadu</span></h1>
+    <p class="lead" data-i18n="hero.lead">The building, minarets and structural roof of this masjid are built, but work stopped when the money ran out. The first need: 20 bags of cement for the entrance corridor floor.</p>
     <div class="cta">
-      <a class="btn btn-gold" href="#donate"><svg aria-hidden="true"><use href="#i-heart"/></svg><span data-i18n="hero.donate">Hissa dalen</span></a>
-      <a class="btn btn-light" href="#progress" data-i18n="hero.progress">Kaam ki report dekhein</a>
+      <a class="btn btn-gold" href="#donate"><svg aria-hidden="true"><use href="#i-heart"/></svg><span data-i18n="hero.donate">Donate</span></a>
+      <a class="btn btn-light" href="#progress" data-i18n="hero.progress">See the progress</a>
     </div>
     <div class="hero-meter" id="heroMeter" hidden>
       <div class="row"><span id="heroCement"></span><span id="heroPct" class="ltr"></span></div>
@@ -102,44 +102,44 @@
 <section class="hadith" aria-label="Hadith">
   <div class="wrap">
     <p class="ar" lang="ar">مَنْ بَنَى مَسْجِدًا لِلَّهِ بَنَى اللَّهُ لَهُ فِي الْجَنَّةِ مِثْلَهُ</p>
-    <p class="tr" data-i18n="hadith.text">"Jis ne Allah ke liye masjid banayi, Allah us ke liye Jannat mein waisa hi ghar banata hai."</p>
+    <p class="tr" data-i18n="hadith.text">"Whoever builds a masjid for Allah, Allah builds for him the like of it in Paradise."</p>
     <p class="ref" lang="en" dir="ltr">Sahih Bukhari 450 · Sahih Muslim 533</p>
   </div>
 </section>
 
 <section id="story" aria-labelledby="story-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="story.eyebrow">Asal kahani</span>
-    <h2 id="story-h" data-i18n="story.h2">Ek adhoora khwab</h2>
+    <span class="eyebrow" data-i18n="story.eyebrow">The real story</span>
+    <h2 id="story-h" data-i18n="story.h2">An unfinished dream</h2>
     <ol class="timeline">
-      <li><b data-i18n="story.s1t">Shuruaat</b><span data-i18n="story.s1">Mere marhoom behnoi ne yeh zameen khareedi aur apni jama-poonji se masjid ki tameer shuru ki.</span></li>
-      <li><b data-i18n="story.s2t">Intiqal</b><span data-i18n="story.s2">Masjid mukammal hone se pehle hi un ka intiqal ho gaya. Allah un ki maghfirat farmaye.</span></li>
-      <li><b data-i18n="story.s3t">Ghar walon ki koshish</b><span data-i18n="story.s3">Un ke baad ghar walon ne jitna ho saka kaam aage barhaya.</span></li>
-      <li><b data-i18n="story.s4t">Aaj ka haal</b><span data-i18n="story.s4">Ab paise khatam ho gaye hain aur takreeban ek saal se kaam ruka hua hai. Ghar ki aamdani sirf kuch dukanon ka kiraya hai, jo masjid khulne ke baad pesh imam ki tankhwah mein jayega.</span></li>
-      <li><b data-i18n="story.s5t">Kya baqi hai</b><span data-i18n="story.s5">Farsh, false ceiling, paint, pankhe aur lights, lakri ki khidkiyan aur darwaze, wazu khana ki tiles aur loud speaker.</span></li>
-      <li><b data-i18n="story.s6t">Aap kaise madad kar sakte hain</b><span data-i18n="story.s6">Choti si raqam bhi kaam aati hai. Neeche har zaroorat aur har kharche ka hisaab khula rakha gaya hai.</span></li>
+      <li><b data-i18n="story.s1t">How it began</b><span data-i18n="story.s1">My late brother-in-law bought this plot and began building the masjid with his own savings.</span></li>
+      <li><b data-i18n="story.s2t">His passing</b><span data-i18n="story.s2">He passed away before it was finished. May Allah forgive him.</span></li>
+      <li><b data-i18n="story.s3t">The family carried on</b><span data-i18n="story.s3">After him, the family took the work as far as they could.</span></li>
+      <li><b data-i18n="story.s4t">Where it stands</b><span data-i18n="story.s4">The money has run out and work has stopped for about a year. The family's only income is rent from a few shops, which will also pay the imam's salary once the masjid opens.</span></li>
+      <li><b data-i18n="story.s5t">What remains</b><span data-i18n="story.s5">Flooring, false ceiling, paint, fans and lights, wooden windows and doors, wudu tiles and a sound system.</span></li>
+      <li><b data-i18n="story.s6t">How you can help</b><span data-i18n="story.s6">Even a small amount helps. Every need and every expense is listed openly below.</span></li>
     </ol>
-    <p class="note" data-i18n="story.note"><b>Masjid abhi namaz ke liye nahi khuli.</b> Farsh aur baqi kaam ke baad hi khulegi, in sha Allah.</p>
-    <p class="dua" data-i18n="story.dua">Allah is masjid ko mukammal karwaye aur marhoom ke liye sadqa-e-jariya banaye. Aameen.</p>
+    <p class="note" data-i18n="story.note"><b>The masjid is not yet open for prayer.</b> It will open once the floors and remaining work are done, in sha Allah.</p>
+    <p class="dua" data-i18n="story.dua">May Allah let this masjid be completed and make it a sadaqah jariyah for the deceased. Ameen.</p>
   </div>
 </section>
 
 <section id="campaign" class="camp" aria-labelledby="camp-h">
   <div class="wrap camp-grid">
     <div>
-      <span class="eyebrow" data-i18n="camp.eyebrow">Abhi ki muhim</span>
-      <h2 id="camp-h" data-i18n="camp.h2">20 bori cement: gali ka farsh</h2>
-      <p class="lead" data-i18n="camp.lead">Masjid mein dakhil hone wali gali mein abhi farsh nahi, sirf malba hai. Pehle yeh farsh pakka karna hai.</p>
+      <span class="eyebrow" data-i18n="camp.eyebrow">Current appeal</span>
+      <h2 id="camp-h" data-i18n="camp.h2">20 bags of cement: the corridor floor</h2>
+      <p class="lead" data-i18n="camp.lead">The corridor into the masjid has no floor yet, only rubble. This floor comes first.</p>
       <div class="bags" id="bags" role="img"></div>
       <div class="legend">
-        <span><i style="background:var(--gold)"></i><span data-i18n="camp.legend.covered">Intezam ho gaya</span></span>
-        <span><i style="background:var(--emerald)"></i><span data-i18n="camp.legend.delivered">Masjid pohanch gayi</span></span>
-        <span><i style="background:#efe9da;border:1px solid #d9cfb6"></i><span data-i18n="camp.legend.remaining">Abhi chahiye</span></span>
+        <span><i style="background:var(--gold)"></i><span data-i18n="camp.legend.covered">Covered</span></span>
+        <span><i style="background:var(--emerald)"></i><span data-i18n="camp.legend.delivered">Delivered</span></span>
+        <span><i style="background:#efe9da;border:1px solid #d9cfb6"></i><span data-i18n="camp.legend.remaining">Still needed</span></span>
       </div>
       <div class="stats s3" id="campStats"></div>
-      <p class="small muted" data-i18n="camp.partial">Poori bori zaroori nahi: aap kisi bhi raqam se bori ka hissa de sakte hain.</p>
-      <p class="note" id="campNote" data-i18n="camp.note">Is farsh ke liye sirf cement chahiye: 20 bori × PKR 1,580 = <b>PKR 31,600</b>. Reti pehle se mojood hai, aur mazdoori ka intezam local community ke saath khud kiya jayega.</p>
-      <a class="btn btn-primary" href="#donate" data-purpose="cement"><svg aria-hidden="true"><use href="#i-bag"/></svg><span data-i18n="camp.sponsor">Cement mein hissa dalen</span></a>
+      <p class="small muted" data-i18n="camp.partial">You don't need to give a whole bag: any amount pays for part of one.</p>
+      <p class="note" id="campNote" data-i18n="camp.note">Only cement is needed for this floor: 20 bags × PKR 1,580 = <b>PKR 31,600</b>. The sand is already on site, and the labour will be arranged with the local community.</p>
+      <a class="btn btn-primary" href="#donate" data-purpose="cement"><svg aria-hidden="true"><use href="#i-bag"/></svg><span data-i18n="camp.sponsor">Give towards the cement</span></a>
     </div>
     <div class="camp-photo">
       <picture>
@@ -152,62 +152,62 @@
 
 <section id="dashboard" class="dash" aria-labelledby="dash-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="dash.eyebrow">Hisaab kitaab</span>
-    <h2 id="dash-h" data-i18n="dash.h2">Fundraising ka khula hisaab</h2>
-    <p class="lead" data-i18n="dash.lead">Yeh hisaab haath se update hota hai jab bhi raqam tasdeeq ho ya kharcha ho. Yeh bank ka live data nahi.</p>
+    <span class="eyebrow" data-i18n="dash.eyebrow">The accounts</span>
+    <h2 id="dash-h" data-i18n="dash.h2">Fundraising, in the open</h2>
+    <p class="lead" data-i18n="dash.lead">These figures are updated by hand whenever a donation is confirmed or money is spent. They are not live bank data.</p>
     <div id="loadError" class="load-error" hidden></div>
     <div class="card">
       <div class="stats s3" id="dashStats"></div>
       <div class="bar light" aria-hidden="true"><i id="dashBar"></i></div>
-      <p class="explain" data-i18n="dash.explain">Tasdeeq shuda raqam = sirf woh donations jo account mein aa chuki aur check ho chuki. Kharch = sirf asal raseed wale kharche. Bacha hua = tasdeeq shuda raqam minus kharch. Saaman ki shakal mein diye gaye tohfe (jaise cement ki boriyan) raqam mein nahi gine jaate.</p>
+      <p class="explain" data-i18n="dash.explain">Confirmed donations = only money that has arrived and been checked. Spent = only expenses with a real receipt. Unspent balance = confirmed donations minus spending. Gifts of materials (such as bags of cement) are counted as materials, not money.</p>
     </div>
   </div>
 </section>
 
 <section id="progress" class="camp" aria-labelledby="phase-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="phase.eyebrow">Tameer ke marhale</span>
-    <h2 id="phase-h" data-i18n="phase.h2">Kya ho chuka, kya baqi hai</h2>
-    <h3 data-i18n="phase.doneH">Ho chuka hai (ghar walon ke kharche se)</h3>
+    <span class="eyebrow" data-i18n="phase.eyebrow">Construction phases</span>
+    <h2 id="phase-h" data-i18n="phase.h2">What is done, what remains</h2>
+    <h3 data-i18n="phase.doneH">Done (paid for by the family)</h3>
     <div class="done-list" id="doneList"></div>
-    <h3 style="margin-top:26px" data-i18n="phase.nextH">Abhi baqi hai</h3>
+    <h3 style="margin-top:26px" data-i18n="phase.nextH">Still to do</h3>
     <div class="grid g4" id="phaseList"></div>
-    <p class="small muted" style="margin-top:12px" data-i18n="phase.note">Har kaam ka kharcha aur mehnat alag hai, is liye kaam ginne se poori masjid ka percentage nahi nikala gaya.</p>
+    <p class="small muted" style="margin-top:12px" data-i18n="phase.note">Each job differs in cost and effort, so no overall completion percentage is worked out from the number of jobs.</p>
   </div>
 </section>
 
 <section id="sponsor" aria-labelledby="sp-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="sp.eyebrow">Koi cheez apne zimme lein</span>
-    <h2 id="sp-h" data-i18n="sp.h2">Kisi khaas cheez mein hissa dalen</h2>
-    <p class="lead" data-i18n="sp.lead">Cheez chunein, phir neeche diye gaye tareeqe se raqam bhejein aur WhatsApp par bata dein ke kis cheez ke liye hai.</p>
+    <span class="eyebrow" data-i18n="sp.eyebrow">Sponsor an item</span>
+    <h2 id="sp-h" data-i18n="sp.h2">Give towards something specific</h2>
+    <p class="lead" data-i18n="sp.lead">Choose an item, send money by one of the methods below, and tell us on WhatsApp what it was for.</p>
     <div class="grid g4" id="itemList"></div>
-    <p class="small muted" style="margin-top:12px" data-i18n="sp.disclaimer">Cheez chunne se donation nahi hoti. Donation tab hoti hai jab aap apni app se raqam bhejte hain.</p>
+    <p class="small muted" style="margin-top:12px" data-i18n="sp.disclaimer">Choosing an item is not a donation. A donation happens when you send money from your own app.</p>
   </div>
 </section>
 
 <section id="donate" class="donate" aria-labelledby="don-h" tabindex="-1">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="don.eyebrow">Hissa dalen</span>
-    <h2 id="don-h" data-i18n="don.h2">Allah ke ghar ki tameer mein shareek hon</h2>
-    <p class="lead" data-i18n="don.lead">Raqam aap apni Easypaisa ya bank app se khud bhejte hain. Yeh website paise wasool nahi karti.</p>
-    <p class="note red" data-i18n="don.zakat">Sirf <b>sadqa / lillah</b> qubool hai, <b>zakat nahi</b>.</p>
-    <p class="note" data-i18n="don.small">Zyada nahi de sakte? Koi baat nahi. <b>5 PKR</b> ya <b>10 PKR</b> bhi bhej sakte hain. Allah ke ghar ki ek eent mein bhi aap ka hissa ho, yahi bohat hai.</p>
+    <span class="eyebrow" data-i18n="don.eyebrow">Donate</span>
+    <h2 id="don-h" data-i18n="don.h2">Take part in building a house of Allah</h2>
+    <p class="lead" data-i18n="don.lead">You send the money yourself from your Easypaisa or banking app. This website does not take payments.</p>
+    <p class="note red" data-i18n="don.zakat">Only <b>sadaqah / lillah</b> is accepted, <b>not zakat</b>.</p>
+    <p class="note" data-i18n="don.small">Can't give much? That's fine. Even <b>PKR 5</b> or <b>PKR 10</b> is welcome. A share in a single brick of a house of Allah is a lot.</p>
 
-    <h3 id="amtLbl" data-i18n="don.amountH">Raqam chunein (sirf mashwara, koi had nahi)</h3>
+    <h3 id="amtLbl" data-i18n="don.amountH">Choose an amount (a suggestion, not a minimum)</h3>
     <div class="amounts" id="amounts" role="group" aria-labelledby="amtLbl"></div>
     <div class="custom">
-      <label for="customAmt" data-i18n="don.custom">Apni raqam</label>
-      <input id="customAmt" type="number" inputmode="numeric" min="1" step="1" placeholder="PKR mein raqam" data-i18n-ph="don.customPh">
+      <label for="customAmt" data-i18n="don.custom">Other amount</label>
+      <input id="customAmt" type="number" inputmode="numeric" min="1" step="1" placeholder="Amount in PKR" data-i18n-ph="don.customPh">
     </div>
     <div class="purpose" aria-live="polite">
-      <span data-i18n="don.for">Kis ke liye</span>: <b id="purposeName"></b>
-      <button type="button" class="btn btn-ghost btn-sm" id="purposeClear" hidden data-i18n="don.clear">Hata dein</button>
+      <span data-i18n="don.for">For</span>: <b id="purposeName"></b>
+      <button type="button" class="btn btn-ghost btn-sm" id="purposeClear" hidden data-i18n="don.clear">Clear</button>
     </div>
 
     <div class="tabs" role="tablist">
-      <button type="button" class="tab" role="tab" id="tab-pk" aria-controls="panel-pk" aria-selected="true" data-i18n="don.tabPk">Pakistan se</button>
-      <button type="button" class="tab" role="tab" id="tab-ab" aria-controls="panel-ab" aria-selected="false" tabindex="-1" data-i18n="don.tabAbroad">Bahar se</button>
+      <button type="button" class="tab" role="tab" id="tab-pk" aria-controls="panel-pk" aria-selected="true" data-i18n="don.tabPk">From Pakistan</button>
+      <button type="button" class="tab" role="tab" id="tab-ab" aria-controls="panel-ab" aria-selected="false" tabindex="-1" data-i18n="don.tabAbroad">From abroad</button>
     </div>
 
     <div class="panel" role="tabpanel" id="panel-pk" aria-labelledby="tab-pk">
@@ -216,11 +216,11 @@
           <span class="label">EASYPAISA</span>
           <div class="ep-num">0321-3458570</div>
           <p><span data-i18n="don.epTitle">Account title</span>: <strong class="ltr">Khuda Bux</strong></p>
-          <button class="btn btn-primary" type="button" data-copy="03213458570"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyNum">Number copy karein</span></button><span class="copied" role="status"></span>
+          <button class="btn btn-primary" type="button" data-copy="03213458570"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyNum">Copy number</span></button><span class="copied" role="status"></span>
           <ol class="steps">
-            <li data-i18n="don.epSteps1">Easypaisa ya kisi bhi bank app mein <b>Send Money → Easypaisa</b> chunein.</li>
-            <li data-i18n="don.epSteps2">Number <b>0321-3458570</b> likhein aur naam <b>Khuda Bux</b> check kar lein.</li>
-            <li data-i18n="don.epSteps3">Raqam bhej kar WhatsApp par bata dein (neeche button), taake hum hisaab mein likh sakein.</li>
+            <li data-i18n="don.epSteps1">In Easypaisa or any banking app, choose <b>Send Money → Easypaisa</b>.</li>
+            <li data-i18n="don.epSteps2">Enter <b>0321-3458570</b> and check the name shows <b>Khuda Bux</b>.</li>
+            <li data-i18n="don.epSteps3">After sending, tell us on WhatsApp (button below) so we can record it.</li>
           </ol>
         </div>
         <div class="card bankcard">
@@ -233,13 +233,13 @@
               <dt data-i18n="don.accNo">Account no.</dt><dd>11480081009816015</dd>
               <dt>IBAN</dt><dd>PK05 BAHL 1148 0081 0098 1601</dd>
             </dl>
-            <button class="btn btn-primary btn-sm" type="button" data-copy="PK05BAHL1148008100981601"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyIban">IBAN copy karein</span></button><span class="copied" role="status"></span>
-            <button class="btn btn-ghost btn-sm" type="button" data-copy="11480081009816015"><span data-i18n="don.copyAcc">Account no. copy karein</span></button><span class="copied" role="status"></span>
-            <p class="small" style="margin-top:12px" data-i18n="don.bankHow">Kisi bhi Pakistani bank app mein <b>Send Money → IBAN / Raast</b> chunein, ya QR code scan karein.</p>
+            <button class="btn btn-primary btn-sm" type="button" data-copy="PK05BAHL1148008100981601"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyIban">Copy IBAN</span></button><span class="copied" role="status"></span>
+            <button class="btn btn-ghost btn-sm" type="button" data-copy="11480081009816015"><span data-i18n="don.copyAcc">Copy account no.</span></button><span class="copied" role="status"></span>
+            <p class="small" style="margin-top:12px" data-i18n="don.bankHow">In any Pakistani banking app choose <b>Send Money → IBAN / Raast</b>, or scan the QR code.</p>
           </div>
           <figure class="qr">
             <img src="img/bank-qr.png" alt="Raast QR: Bank AL Habib, KHUDA BUX BABAR" width="180" height="180" loading="lazy">
-            <figcaption><span data-i18n="don.qrCap">Bank app se scan karein</span><br><a href="img/bank-qr.png" target="_blank" rel="noopener" data-i18n="don.qrOpen">QR bara karein / save karein</a></figcaption>
+            <figcaption><span data-i18n="don.qrCap">Scan with your banking app</span><br><a href="img/bank-qr.png" target="_blank" rel="noopener" data-i18n="don.qrOpen">Enlarge / save QR</a></figcaption>
           </figure>
         </div>
       </div>
@@ -248,10 +248,10 @@
     <div class="panel" role="tabpanel" id="panel-ab" aria-labelledby="tab-ab" hidden>
       <div class="card">
         <span class="label gold">FROM ABROAD</span>
-        <h3 style="margin-top:8px" data-i18n="don.abroadH">UK, USA, Canada, Gulf ya kahin aur se</h3>
+        <h3 style="margin-top:8px" data-i18n="don.abroadH">From the UK, USA, Canada, the Gulf or anywhere else</h3>
         <ol class="steps">
-          <li data-i18n="don.abroad1">Money transfer app mein <b>Pakistan → Easypaisa (mobile wallet)</b> chunein aur number 0321-3458570 likhein.</li>
-          <li data-i18n="don.abroad2">Ya <b>Pakistan → Bank deposit</b> chunein aur upar wali Bank AL Habib details likhein.</li>
+          <li data-i18n="don.abroad1">In a money transfer app choose <b>Pakistan → Easypaisa (mobile wallet)</b> and enter 0321-3458570.</li>
+          <li data-i18n="don.abroad2">Or choose <b>Pakistan → Bank deposit</b> and enter the Bank AL Habib details above.</li>
         </ol>
         <dl class="bank">
           <dt data-i18n="don.epTitle">Account title</dt><dd>KHUDA BUX BABAR</dd>
@@ -260,33 +260,33 @@
           <dt>IBAN</dt><dd>PK05 BAHL 1148 0081 0098 1601</dd>
           <dt>Easypaisa</dt><dd>0321-3458570 (Khuda Bux)</dd>
         </dl>
-        <button class="btn btn-primary btn-sm" type="button" data-copy="03213458570"><span data-i18n="don.copyNum">Number copy karein</span></button><span class="copied" role="status"></span>
-        <button class="btn btn-ghost btn-sm" type="button" data-copy="PK05BAHL1148008100981601"><span data-i18n="don.copyIban">IBAN copy karein</span></button><span class="copied" role="status"></span>
-        <p style="margin-top:12px" data-i18n="don.abroadApps">Kuch apps jo Pakistan bhejti hain (misaal ke taur par):</p>
+        <button class="btn btn-primary btn-sm" type="button" data-copy="03213458570"><span data-i18n="don.copyNum">Copy number</span></button><span class="copied" role="status"></span>
+        <button class="btn btn-ghost btn-sm" type="button" data-copy="PK05BAHL1148008100981601"><span data-i18n="don.copyIban">Copy IBAN</span></button><span class="copied" role="status"></span>
+        <p style="margin-top:12px" data-i18n="don.abroadApps">Some apps that send to Pakistan (examples only):</p>
         <div class="apps" lang="en"><span>Remitly</span><span>Western Union</span><span>WorldRemit</span><span>Taptap Send</span><span>ACE Money Transfer</span></div>
-        <p class="small muted" data-i18n="don.abroadCheck">Har app har mulk mein ek jaisi nahi. Fees, exchange rate, waqt aur Easypaisa ka option bhejne se pehle apni app mein check karein. Hum kisi app ki guarantee nahi dete.</p>
+        <p class="small muted" data-i18n="don.abroadCheck">Services differ by country. Check the fees, exchange rate, delivery time and whether Easypaisa is offered in your app before you send. We cannot guarantee any provider.</p>
       </div>
     </div>
 
     <div class="card confirm">
-      <h3 data-i18n="don.confirmH">Bhejne ke baad</h3>
-      <p data-i18n="don.confirm">WhatsApp par raqam aur tareekh bata dein. Screenshot zaroori nahi; agar bhejein to hum use public nahi karenge. Aap ka naam sirf aap ki ijazat se dikhega, warna "Anonymous".</p>
-      <a class="btn wa-btn" id="waConfirm" href="https://wa.me/923213458570" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="don.wa">WhatsApp par batayein</span></a>
-      <p class="wa-num"><span class="ltr">WhatsApp:</span> <b class="ltr">+92 321 3458570</b> <span class="muted">(Khuda Bux Babar)</span> <button class="btn btn-ghost btn-sm" type="button" data-copy="03213458570"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyNum">Number copy karein</span></button><span class="copied" role="status"></span></p>
-      <p class="small muted" data-i18n="don.personal">Yeh account Khuda Bux Babar ka zaati account hai. Woh marhoom ke saale aur un ki bewa ke bhai hain, aur yeh appeal wahi chala rahe hain. Yeh registered charity nahi, ghar ki appeal hai.</p>
+      <h3 data-i18n="don.confirmH">After you send</h3>
+      <p data-i18n="don.confirm">Tell us the amount and date on WhatsApp. A screenshot is optional; if you send one, it will never be made public. Your name is shown only with your permission, otherwise "Anonymous".</p>
+      <a class="btn wa-btn" id="waConfirm" href="https://wa.me/923213458570" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="don.wa">Tell us on WhatsApp</span></a>
+      <p class="wa-num"><span class="ltr">WhatsApp:</span> <b class="ltr">+92 321 3458570</b> <span class="muted">(Khuda Bux Babar)</span> <button class="btn btn-ghost btn-sm" type="button" data-copy="03213458570"><svg aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="don.copyNum">Copy number</span></button><span class="copied" role="status"></span></p>
+      <p class="small muted" data-i18n="don.personal">This is the personal account of Khuda Bux Babar, the late founder's brother-in-law and the brother of his widow, who runs this appeal. It is a family appeal, not a registered charity.</p>
     </div>
   </div>
 </section>
 
 <section id="media" aria-labelledby="media-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="media.eyebrow">Video aur tasveerein</span>
-    <h2 id="media-h" data-i18n="media.h2">Masjid ka haal apni aankhon se dekhein</h2>
+    <span class="eyebrow" data-i18n="media.eyebrow">Video and photos</span>
+    <h2 id="media-h" data-i18n="media.h2">See the masjid for yourself</h2>
     <div class="media">
       <video src="video/masjid-english.mp4" poster="img/poster-english.jpg" controls preload="none" playsinline width="1280" height="720"></video>
       <div>
         <div class="gallery" id="gallery"></div>
-        <p style="margin-top:14px"><a href="https://drive.google.com/drive/folders/1_mji5OxczXA02-x5dPBFpKMKZA6NXVI4" target="_blank" rel="noopener" data-i18n="media.drive">Mazeed videos aur presentation: Google Drive folder</a></p>
+        <p style="margin-top:14px"><a href="https://drive.google.com/drive/folders/1_mji5OxczXA02-x5dPBFpKMKZA6NXVI4" target="_blank" rel="noopener" data-i18n="media.drive">More videos and a presentation: Google Drive folder</a></p>
       </div>
     </div>
   </div>
@@ -294,33 +294,33 @@
 
 <section id="verify" class="camp trust" aria-labelledby="ver-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="ver.eyebrow">Bharosa</span>
-    <h2 id="ver-h" data-i18n="ver.h2">Transparency aur tasdeeq</h2>
+    <span class="eyebrow" data-i18n="ver.eyebrow">Trust</span>
+    <h2 id="ver-h" data-i18n="ver.h2">Transparency &amp; Verification</h2>
     <div class="grid g2">
-      <div class="card"><h3><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="ver.loc">Asal jagah</span></h3><p data-i18n="ver.locText">Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh, Pakistan. Aap aa kar khud dekh sakte hain.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moro+Road+Dadu+Sindh" target="_blank" rel="noopener" data-i18n="ver.map">Google Maps par Dadu dekhein</a></div>
-      <div class="card"><h3><svg aria-hidden="true"><use href="#i-user"/></svg><span data-i18n="ver.who">Appeal kaun chala raha hai</span></h3><p data-i18n="ver.whoText">Khuda Bux Babar, marhoom ke saale. Raqam unhi ke Easypaisa aur Bank AL Habib account mein aati hai.</p><p class="small muted" data-i18n="foot.notCharity">Ghar ki appeal, registered charity nahi.</p></div>
-      <div class="card"><h3><svg aria-hidden="true"><use href="#i-video"/></svg><span data-i18n="ver.live">Live video</span></h3><p data-i18n="ver.liveText">Aap chahein to kaam ke dauran WhatsApp par live video call kar ke masjid dekh sakte hain.</p></div>
-      <div class="card"><h3><svg aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="ver.how">Raqam kaise sambhali jati hai</span></h3><p data-i18n="ver.howText">Har tasdeeq shuda donation neeche ledger mein likhi jati hai. Har kharche ki raseed (zaati maloomat chhupa kar) yahan lagti hai. Har raqam isi masjid ki tameer par lagegi.</p></div>
+      <div class="card"><h3><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="ver.loc">Location</span></h3><p data-i18n="ver.locText">Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh, Pakistan. You are welcome to visit.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moro+Road+Dadu+Sindh" target="_blank" rel="noopener" data-i18n="ver.map">See Dadu on Google Maps</a></div>
+      <div class="card"><h3><svg aria-hidden="true"><use href="#i-user"/></svg><span data-i18n="ver.who">Who runs the appeal</span></h3><p data-i18n="ver.whoText">Khuda Bux Babar, brother-in-law of the late founder. Money goes to his Easypaisa and Bank AL Habib accounts.</p><p class="small muted" data-i18n="foot.notCharity">A family appeal, not a registered charity.</p></div>
+      <div class="card"><h3><svg aria-hidden="true"><use href="#i-video"/></svg><span data-i18n="ver.live">Live video</span></h3><p data-i18n="ver.liveText">If you wish, you can see the masjid on a live WhatsApp video call while work is under way.</p></div>
+      <div class="card"><h3><svg aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="ver.how">How the money is handled</span></h3><p data-i18n="ver.howText">Every confirmed donation is listed in the ledger below. Every expense gets its receipt posted here, with personal details hidden. All money goes to building this masjid.</p></div>
     </div>
 
     <div class="ledger" id="donLedger">
-      <h3 data-i18n="ver.ledgerH">Donations ka ledger</h3>
+      <h3 data-i18n="ver.ledgerH">Donation ledger</h3>
       <div class="filters">
-        <label><span data-i18n="ver.filterPhase">Marhala</span><select id="fPhase"></select></label>
-        <label><span data-i18n="ver.filterPurpose">Maqsad</span><select id="fPurpose"></select></label>
-        <label><span data-i18n="ver.from">Se</span><input type="date" id="fFrom"></label>
-        <label><span data-i18n="ver.to">Tak</span><input type="date" id="fTo"></label>
+        <label><span data-i18n="ver.filterPhase">Phase</span><select id="fPhase"></select></label>
+        <label><span data-i18n="ver.filterPurpose">Purpose</span><select id="fPurpose"></select></label>
+        <label><span data-i18n="ver.from">From</span><input type="date" id="fFrom"></label>
+        <label><span data-i18n="ver.to">To</span><input type="date" id="fTo"></label>
       </div>
       <div id="donTable"></div>
-      <button type="button" class="btn btn-ghost btn-sm more" id="donMore" hidden data-i18n="ver.more">Mazeed dikhayen</button>
+      <button type="button" class="btn btn-ghost btn-sm more" id="donMore" hidden data-i18n="ver.more">Show more</button>
     </div>
 
     <div class="ledger">
-      <h3 data-i18n="ver.expH">Kharchon aur raseedon ka ledger</h3>
+      <h3 data-i18n="ver.expH">Expenses and receipts</h3>
       <div id="expTable"></div>
     </div>
     <div class="ledger">
-      <h3 data-i18n="ver.quoteH">Qeemat ke quotations (kharcha nahi)</h3>
+      <h3 data-i18n="ver.quoteH">Supplier quotations (not spending)</h3>
       <div id="quoteTable"></div>
     </div>
   </div>
@@ -329,49 +329,49 @@
 <section id="updates" aria-labelledby="upd-h">
   <div class="wrap">
     <span class="eyebrow" data-i18n="upd.eyebrow">Updates</span>
-    <h2 id="upd-h" data-i18n="upd.h2">Kaam ka haal, tareekh ke saath</h2>
+    <h2 id="upd-h" data-i18n="upd.h2">Progress, with dates</h2>
     <ol class="updates" id="updateList"></ol>
   </div>
 </section>
 
 <section id="faq" class="camp" aria-labelledby="faq-h">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="faq.eyebrow">Aksar puchhe jaane wale sawal</span>
-    <h2 id="faq-h" data-i18n="faq.h2">Sawal aur jawab</h2>
-    <details><summary data-i18n="faq.q1">Masjid kahan hai?</summary><p class="a" data-i18n="faq.a1">Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh, Pakistan.</p></details>
-    <details><summary data-i18n="faq.q2">Tameer kis ne shuru ki?</summary><p class="a" data-i18n="faq.a2">Khuda Bux Babar ke marhoom behnoi ne. Unhon ne zameen khareedi aur apni jama-poonji se kaam shuru kiya.</p></details>
-    <details><summary data-i18n="faq.q3">Kaam kyun ruka?</summary><p class="a" data-i18n="faq.a3">Un ke intiqal ke baad ghar walon ne kaam jari rakha, magar paise khatam ho gaye. Takreeban ek saal se kaam ruka hua hai.</p></details>
-    <details><summary data-i18n="faq.q4">Donations kaun sambhalta hai?</summary><p class="a" data-i18n="faq.a4">Khuda Bux Babar. Raqam unke zaati Easypaisa aur Bank AL Habib account mein aati hai. Yeh registered charity nahi.</p></details>
-    <details><summary data-i18n="faq.q5">Main masjid ki tasdeeq kaise karun?</summary><p class="a" data-i18n="faq.a5">Tasveerein aur video dekhein, WhatsApp par live video call maangein, ya khud aa kar dekhein.</p></details>
-    <details><summary data-i18n="faq.q6">Abhi ka target kitna hai?</summary><p class="a" data-i18n="faq.a6">20 bori cement, PKR 1,580 fi bori: kul PKR 31,600. Reti mojood hai aur mazdoori local community ke saath khud hogi.</p></details>
-    <details><summary data-i18n="faq.q7">Kya choti raqam de sakta hoon?</summary><p class="a" data-i18n="faq.a7">Ji haan, 5 PKR bhi. Koi kam az kam had nahi.</p></details>
-    <details><summary data-i18n="faq.q8">Kya kisi khaas cheez ke liye de sakta hoon?</summary><p class="a" data-i18n="faq.a8">Ji haan. "Kisi khaas cheez mein hissa dalen" se cheez chunein aur WhatsApp par bata dein.</p></details>
-    <details><summary data-i18n="faq.q9">Kya walidain ki taraf se de sakta hoon?</summary><p class="a" data-i18n="faq.a9">Ji haan. WhatsApp par naam bata dein. Ledger mein naam sirf aap ki ijazat se likha jayega.</p></details>
-    <details><summary data-i18n="faq.q10">Kya bahar ke mulk se de sakta hoon?</summary><p class="a" data-i18n="faq.a10">"Bahar se" tab dekhein. Apni transfer app mein Pakistan → Easypaisa ya Bank deposit chunein. Fees aur option apni app mein check karein.</p></details>
-    <details><summary data-i18n="faq.q11">Kya zakat qubool hai?</summary><p class="a" data-i18n="faq.a11">Nahi. Sirf sadqa aur lillah.</p></details>
-    <details><summary data-i18n="faq.q12">Raseedein kaise dekhun?</summary><p class="a" data-i18n="faq.a12">"Transparency aur tasdeeq" mein kharchon ka ledger dekhein. Har kharche ke saath raseed lagegi.</p></details>
-    <details><summary data-i18n="faq.q13">Target se zyada raqam aa gayi to?</summary><p class="a" data-i18n="faq.a13">Har raqam isi masjid ki tameer par lagegi: agle marhale (jaise marble farsh) par.</p></details>
-    <details><summary data-i18n="faq.q14">Rabta kaise karun?</summary><p class="a" data-i18n="faq.a14">WhatsApp: +92 321 3458570 (Khuda Bux Babar).</p></details>
-    <details><summary data-i18n="faq.q15">Kya masjid dekhne aa sakta hoon?</summary><p class="a" data-i18n="faq.a15">Ji haan. Pata upar diya hai. Aane se pehle WhatsApp kar dein to koi wahan mil lega.</p></details>
+    <span class="eyebrow" data-i18n="faq.eyebrow">Questions</span>
+    <h2 id="faq-h" data-i18n="faq.h2">Frequently asked questions</h2>
+    <details><summary data-i18n="faq.q1">Where is the masjid?</summary><p class="a" data-i18n="faq.a1">Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh, Pakistan.</p></details>
+    <details><summary data-i18n="faq.q2">Who started building it?</summary><p class="a" data-i18n="faq.a2">Khuda Bux Babar's late brother-in-law. He bought the plot and began the work with his own savings.</p></details>
+    <details><summary data-i18n="faq.q3">Why did work stop?</summary><p class="a" data-i18n="faq.a3">After he passed away the family continued, but the money ran out. Work has been stopped for about a year.</p></details>
+    <details><summary data-i18n="faq.q4">Who manages the donations?</summary><p class="a" data-i18n="faq.a4">Khuda Bux Babar. Money goes to his personal Easypaisa and Bank AL Habib accounts. This is not a registered charity.</p></details>
+    <details><summary data-i18n="faq.q5">How can I verify the masjid?</summary><p class="a" data-i18n="faq.a5">Look at the photos and video, ask for a live WhatsApp video call, or visit in person.</p></details>
+    <details><summary data-i18n="faq.q6">What is the current target?</summary><p class="a" data-i18n="faq.a6">20 bags of cement at PKR 1,580 a bag: PKR 31,600 in total. The sand is already there and the labour will be arranged with the local community.</p></details>
+    <details><summary data-i18n="faq.q7">Can I give a small amount?</summary><p class="a" data-i18n="faq.a7">Yes, even PKR 5. There is no minimum.</p></details>
+    <details><summary data-i18n="faq.q8">Can I sponsor a particular item?</summary><p class="a" data-i18n="faq.a8">Yes. Pick it under "Give towards something specific" and tell us on WhatsApp.</p></details>
+    <details><summary data-i18n="faq.q9">Can I give on behalf of my parents?</summary><p class="a" data-i18n="faq.a9">Yes. Tell us their names on WhatsApp. Names appear in the ledger only with your permission.</p></details>
+    <details><summary data-i18n="faq.q10">Can I give from another country?</summary><p class="a" data-i18n="faq.a10">See the "From abroad" tab. In your transfer app choose Pakistan → Easypaisa or Bank deposit, and check fees and options in the app.</p></details>
+    <details><summary data-i18n="faq.q11">Is zakat accepted?</summary><p class="a" data-i18n="faq.a11">No. Only sadaqah and lillah.</p></details>
+    <details><summary data-i18n="faq.q12">How can I see the receipts?</summary><p class="a" data-i18n="faq.a12">Open the expenses ledger under "Transparency &amp; Verification". Each expense will have its receipt.</p></details>
+    <details><summary data-i18n="faq.q13">What if more than the target comes in?</summary><p class="a" data-i18n="faq.a13">All money goes to building this same masjid: it moves to the next phase, such as the marble floor.</p></details>
+    <details><summary data-i18n="faq.q14">How do I contact the fundraiser?</summary><p class="a" data-i18n="faq.a14">WhatsApp: +92 321 3458570 (Khuda Bux Babar).</p></details>
+    <details><summary data-i18n="faq.q15">Can I visit the site?</summary><p class="a" data-i18n="faq.a15">Yes. The address is above. Message on WhatsApp before you come so someone can meet you.</p></details>
 
     <div class="card" id="privacy" style="margin-top:22px">
       <h3 data-i18n="priv.h">Privacy notice</h3>
-      <p data-i18n="priv.p1">Yeh website koi form, cookie ya tracker istemal nahi karti, aur aap ki koi maloomat jama nahi karti.</p>
-      <p data-i18n="priv.p2">WhatsApp par aap jo raqam aur tareekh batate hain, woh sirf hisaab milane ke liye hai.</p>
-      <p data-i18n="priv.p3">Public ledger mein sirf ref, tareekh, raqam, maqsad aur (ijazat ho to) naam aur mulk dikhte hain. Phone number, transaction ID, account number aur screenshot kabhi public nahi hote.</p>
-      <p data-i18n="priv.p4">Raseedon par zaati maloomat chhupa kar lagayi jati hai. Naam hatwana ho to WhatsApp kar dein.</p>
+      <p data-i18n="priv.p1">This website uses no forms, cookies or trackers and collects no information about you.</p>
+      <p data-i18n="priv.p2">The amount and date you tell us on WhatsApp are used only to match donations to the ledger.</p>
+      <p data-i18n="priv.p3">The public ledger shows only a reference, date, amount, purpose and, with permission, a name and country. Phone numbers, transaction IDs, account numbers and screenshots are never published.</p>
+      <p data-i18n="priv.p4">Receipts are posted with personal details hidden. To have your name removed, message us on WhatsApp.</p>
     </div>
   </div>
 </section>
 
 <section class="share" aria-labelledby="share-h">
   <div class="wrap">
-    <h2 id="share-h" data-i18n="share.h">Doosron tak pohanchayen</h2>
-    <p data-i18n="share.lead">Shayad kisi ki ek eent is masjid ko mukammal kar de.</p>
+    <h2 id="share-h" data-i18n="share.h">Pass it on</h2>
+    <p data-i18n="share.lead">One person's single brick might be what completes this masjid.</p>
     <div class="row">
-      <button type="button" class="btn btn-gold" id="shareNative" hidden><svg aria-hidden="true"><use href="#i-share"/></svg><span data-i18n="share.btn">Share karein</span></button>
-      <a class="btn btn-light" id="shareWa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="share.wa">WhatsApp par bhejein</span></a>
-      <button type="button" class="btn btn-light" id="shareCopy"><svg aria-hidden="true"><use href="#i-link"/></svg><span data-i18n="share.copy">Link copy karein</span></button><span class="copied" role="status"></span>
+      <button type="button" class="btn btn-gold" id="shareNative" hidden><svg aria-hidden="true"><use href="#i-share"/></svg><span data-i18n="share.btn">Share</span></button>
+      <a class="btn btn-light" id="shareWa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="share.wa">Send on WhatsApp</span></a>
+      <button type="button" class="btn btn-light" id="shareCopy"><svg aria-hidden="true"><use href="#i-link"/></svg><span data-i18n="share.copy">Copy link</span></button><span class="copied" role="status"></span>
     </div>
   </div>
 </section>
@@ -382,32 +382,32 @@
     <div>
       <b>Masjid Dadu</b>
       <p>Near The Royal Pizza, Moro Road, near Miskeen Hotel, Dadu, Sindh, Pakistan</p>
-      <p data-i18n="foot.notCharity">Ghar ki appeal, registered charity nahi.</p>
+      <p data-i18n="foot.notCharity">A family appeal, not a registered charity.</p>
     </div>
     <div>
-      <b data-i18n="foot.contact">Rabta</b>
-      <p>Khuda Bux Babar<br><a href="https://wa.me/923213458570" target="_blank" rel="noopener"><span data-i18n="foot.wa">WhatsApp par message karein</span>: <span class="ltr">+92 321 3458570</span></a></p>
+      <b data-i18n="foot.contact">Contact</b>
+      <p>Khuda Bux Babar<br><a href="https://wa.me/923213458570" target="_blank" rel="noopener"><span data-i18n="foot.wa">Message on WhatsApp</span>: <span class="ltr">+92 321 3458570</span></a></p>
     </div>
     <div>
-      <p data-i18n="foot.dua">JazakAllahu khairan. Allah aap ke sadqe ko qubool farmaye.</p>
+      <p data-i18n="foot.dua">JazakAllahu khairan. May Allah accept your sadaqah.</p>
       <p><a href="#privacy" data-i18n="priv.h">Privacy notice</a></p>
     </div>
   </div>
 </footer>
 
 <div class="sticky" role="region" aria-label="Easypaisa">
-  <div class="t"><b>0321-3458570</b><small data-i18n="sticky.sub">Easypaisa · sadqa / lillah</small></div>
+  <div class="t"><b>0321-3458570</b><small data-i18n="sticky.sub">Easypaisa · sadaqah / lillah</small></div>
   <button class="btn btn-ghost btn-sm" type="button" data-copy="03213458570" aria-label="Copy 0321-3458570"><svg aria-hidden="true"><use href="#i-copy"/></svg></button><span class="copied sr-only" role="status"></span>
-  <a class="btn btn-primary btn-sm" href="#donate" data-i18n="nav.donate">Hissa dalen</a>
+  <a class="btn btn-primary btn-sm" href="#donate" data-i18n="nav.donate">Donate</a>
 </div>
 
 <dialog id="docModal" aria-labelledby="docTitle">
-  <div class="mh"><b id="docTitle"></b><button type="button" class="btn btn-ghost btn-sm" id="docClose" data-i18n="close">Band karein</button></div>
+  <div class="mh"><b id="docTitle"></b><button type="button" class="btn btn-ghost btn-sm" id="docClose" data-i18n="close">Close</button></div>
   <div class="mb" id="docBody"></div>
 </dialog>
 
 <script src="assets/js/i18n.js?v=10"></script>
 <script src="assets/js/calc.js?v=9"></script>
-<script src="assets/js/app.js?v=9"></script>
+<script src="assets/js/app.js?v=10"></script>
 </body>
 </html>

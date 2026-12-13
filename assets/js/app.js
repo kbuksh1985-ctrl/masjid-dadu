@@ -21,8 +21,8 @@
   function pickLang() {
     var q = new URLSearchParams(location.search).get('lang');
     if (q && LANGS.indexOf(q) >= 0) return q;
-    try { var s = localStorage.getItem('masjidLang'); if (s && LANGS.indexOf(s) >= 0) return s; } catch (e) {}
-    return 'rur';   // always open in Roman Urdu; visitors switch with the language menu
+    try { var s = localStorage.getItem('masjidLangPick'); if (s && LANGS.indexOf(s) >= 0) return s; } catch (e) {}
+    return 'en';   // opens in English; only a language the visitor picked in the menu is remembered
   }
   function t(key, vars) {
     var s = I18N[lang] && key in I18N[lang] ? I18N[lang][key] : (I18N.en[key] !== undefined ? I18N.en[key] : (I18N.rur[key] !== undefined ? I18N.rur[key] : key));
@@ -55,7 +55,6 @@
     document.querySelectorAll('[data-i18n-ph]').forEach(function (n) { n.placeholder = t(n.getAttribute('data-i18n-ph')); });
     $('langSel').value = lang;
     loadFont(lang);
-    try { localStorage.setItem('masjidLang', lang); } catch (e) {}
     if (data) renderAll();
     renderShare();
   }
@@ -366,7 +365,7 @@
 
   /* ---------- start ---------- */
   function wire() {
-    $('langSel').addEventListener('change', function () { lang = this.value; applyLang(); });
+    $('langSel').addEventListener('change', function () { lang = this.value; try { localStorage.setItem('masjidLangPick', lang); } catch (e) {} applyLang(); });
     document.addEventListener('click', function (e) {
       var c = e.target.closest('[data-copy]'); if (c) { copyText(c.getAttribute('data-copy'), c); return; }
       var p = e.target.closest('[data-purpose]'); if (p) setPurpose(p.getAttribute('data-purpose'));

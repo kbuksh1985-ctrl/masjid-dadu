@@ -9,10 +9,10 @@ A family appeal to complete an unfinished masjid in Dadu, Sindh, Pakistan. It is
 - `index.html` holds the page and the payment details. The payment details are written straight into the HTML, so they still show if the data files fail to load.
 - `data/*.json` holds every figure. The page never contains a hardcoded total.
 - `assets/js/calc.js` works out every total, both for the site and for the offline manager.
-- `assets/js/i18n.js` holds the interface text in four languages: Roman Urdu (`rur`, the default), English (`en`), Urdu (`ur`, right to left) and Arabic (`ar`, right to left).
-  - A visitor can pick a language with `?lang=en`. The choice is also remembered in the browser.
+- `assets/js/i18n.js` holds the interface text in four languages: English (`en`, the default), Roman Urdu (`rur`), Urdu (`ur`, right to left) and Arabic (`ar`, right to left).
+  - A visitor can pick a language with `?lang=en`. A language picked in the menu is remembered in the browser.
 - `assets/js/app.js` renders the page using `textContent` only. Nothing from the data files is inserted as HTML.
-- `tools/prefill.js` copies the Roman Urdu text into `index.html`. This makes the page readable without JavaScript and by search engines.
+- `tools/prefill.js` copies the English text into `index.html`. This makes the page readable without JavaScript and by search engines.
   - Run `node tools/prefill.js` after editing `i18n.js`.
   - Also raise the `?v=` number on the CSS and JS links in `index.html`, so visitors' browsers fetch the new files.
 
