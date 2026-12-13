@@ -38,7 +38,7 @@
     },
     {
       "id": "glass", "phase": "P6", "icon": "window", "img": null, "requiredQty": null, "unitCostPKR": null,
-      "title": { "rur": "Khidkiyon ke sheeshe aur jaali", "en": "Window glass and mesh", "ur": "کھڑکیوں کے شیشے اور جالی", "ar": "زجاج النوافذ والشبك" },
+      "title": { "rur": "Lakri ki khidkiyan aur darwaze", "en": "Wooden windows and doors", "ur": "لکڑی کی کھڑکیاں اور دروازے", "ar": "نوافذ وأبواب خشبية" },
       "unit": { "rur": "", "en": "", "ur": "", "ar": "" },
       "desc": { "rur": "Lage hue frame ke liye.", "en": "For the frames already fitted.", "ur": "لگے ہوئے فریموں کے لیے۔", "ar": "للإطارات المركّبة." },
       "log": []

@@ -39,8 +39,8 @@
     {
       "id": "P6", "order": 6, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
       "img": null, "icon": "window", "photos": [], "quotations": [], "receipts": [],
-      "title": { "rur": "Khidkiyon ke sheeshe aur jaali", "en": "Window glass and mesh", "ur": "کھڑکیوں کے شیشے اور جالی", "ar": "زجاج النوافذ والشبك" },
-      "desc": { "rur": "Frame lag chuke hain; sheeshe aur jaali baqi hain.", "en": "Frames are fitted; glass and mesh are still needed.", "ur": "فریم لگ چکے ہیں؛ شیشے اور جالی باقی ہیں۔", "ar": "الإطارات مركّبة، ويبقى الزجاج والشبك." }
+      "title": { "rur": "Lakri ki khidkiyan aur darwaze", "en": "Wooden windows and doors", "ur": "لکڑی کی کھڑکیاں اور دروازے", "ar": "نوافذ وأبواب خشبية" },
+      "desc": { "rur": "Frame lag chuke hain; lakri ki khidkiyan aur darwaze lagna baqi hain.", "en": "Frames are fitted; the wooden windows and doors are still needed.", "ur": "فریم لگ چکے ہیں؛ لکڑی کی کھڑکیاں اور دروازے لگنا باقی ہیں۔", "ar": "الإطارات مركّبة، وتبقى النوافذ والأبواب الخشبية." }
     },
     {
       "id": "P7", "order": 7, "status": "upcoming", "targetPKR": null, "completionPct": null, "completedOn": null,
