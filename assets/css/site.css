@@ -191,8 +191,8 @@ html[dir="rtl"] .bank dd{text-align:end}
 
 /* media */
 .media{display:grid;gap:16px}
-@media(min-width:860px){.media{grid-template-columns:340px 1fr}}
-.media video{width:100%;border-radius:var(--radius);background:#000;aspect-ratio:9/16;object-fit:cover}
+.media>*{min-width:0}
+.media video{width:100%;border-radius:var(--radius);background:#000;aspect-ratio:16/9;object-fit:contain}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 @media(min-width:640px){.gallery{grid-template-columns:repeat(3,1fr)}}
 .gallery figure{margin:0;border-radius:10px;overflow:hidden;background:#ddd}
