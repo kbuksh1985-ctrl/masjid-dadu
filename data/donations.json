@@ -1,4 +1,14 @@
 {
   "_readme": "PUBLIC ledger. Add only confirmed donations, and only the fields below. Never add phone numbers, transaction IDs, account numbers or screenshots here (keep those in the private file of the Campaign Manager). name stays 'Anonymous' unless the donor said yes to showing it. type: money | in_kind. For money: amountPKR. For in_kind: item (an id from materials.json) and qty. purpose: an item id, or 'general'. status: confirmed | pending (pending never counts in totals).",
-  "donations": []
+  "donations": [
+    {
+      "ref": "D-2026-001",
+      "date": "2026-12-20",
+      "type": "money",
+      "amountPKR": 142,
+      "name": "Anonymous",
+      "purpose": "general",
+      "status": "confirmed"
+    }
+  ]
 }

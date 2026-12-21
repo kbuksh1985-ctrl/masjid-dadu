@@ -1,6 +1,6 @@
 {
   "_readme": "Campaign settings. Change lastUpdated whenever you change any data file. Use null for anything not yet confirmed: the site then shows 'awaiting confirmation' instead of a number.",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-21",
   "status": "fundraising",
   "currentPhase": "P1",
   "currency": "PKR",
