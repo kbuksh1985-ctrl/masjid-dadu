@@ -8,7 +8,8 @@
       "amountPKR": 142,
       "name": "Anonymous",
       "purpose": "general",
-      "status": "confirmed"
+      "status": "confirmed",
+      "phase": "P1"
     }
   ]
 }
